@@ -106,6 +106,13 @@ translation and OCR interfaces described in
 `unsupported`, and the UI disables the corresponding entry point. No official
 service addresses or credentials are included in this repository.
 
+## Community
+
+- Questions, plugins and ideas: [GitHub Discussions](https://github.com/ArkoPDF/arkopdf-pc/discussions)
+- Bug reports and pull requests: [GitHub Issues](https://github.com/ArkoPDF/arkopdf-pc/issues)
+- Contributing guidelines: [.github/CONTRIBUTING.md](.github/CONTRIBUTING.md)
+- Reporting security issues: [.github/SECURITY.md](.github/SECURITY.md)
+
 ## Third-party components
 
 See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).

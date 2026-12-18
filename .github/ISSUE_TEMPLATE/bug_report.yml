@@ -1,0 +1,61 @@
+name: Bug report
+description: Report a problem with the ArkoPDF Desktop source code
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug. For questions or feature ideas, please use [Discussions](https://github.com/ArkoPDF/arkopdf-pc/discussions) instead. For security vulnerabilities, report privately via [Security Advisories](https://github.com/ArkoPDF/arkopdf-pc/security/advisories/new).
+  - type: input
+    id: client-version
+    attributes:
+      label: Client version
+      description: Help → About in the desktop app, or the commit/build you compiled
+      placeholder: e.g. 1.0.0.1205
+    validations:
+      required: true
+  - type: input
+    id: windows-version
+    attributes:
+      label: Windows version
+      placeholder: e.g. Windows 11 23H2
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Exact steps, in order
+      placeholder: |
+        1. Open ...
+        2. Click ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behaviour
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs and sample files
+      description: For plugin issues, add relevant lines from %APPDATA%\ArkoPDF\plugin.log. For source builds, mention Visual Studio version, configuration and platform (x86).
+      render: text
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I searched existing issues and discussions first.
+          required: true
+        - label: I removed license keys, session tokens and personal data from anything I attached.
+          required: true

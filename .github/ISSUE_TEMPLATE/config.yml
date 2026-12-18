@@ -1,0 +1,17 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions & troubleshooting
+    url: https://github.com/ArkoPDF/arkopdf-pc/discussions/categories/q-a
+    about: Ask how-to and troubleshooting questions in Discussions Q&A.
+  - name: Feature requests & ideas
+    url: https://github.com/ArkoPDF/arkopdf-pc/discussions/categories/ideas
+    about: Propose an idea and vote on others.
+  - name: Show and tell
+    url: https://github.com/ArkoPDF/arkopdf-pc/discussions/categories/show-and-tell
+    about: Share plugins, tutorials and projects.
+  - name: Security vulnerability
+    url: https://github.com/ArkoPDF/arkopdf-pc/security/advisories/new
+    about: Report vulnerabilities privately.
+  - name: Account, license & billing
+    url: https://arkopdf.com/en/contact
+    about: Contact us about orders, licenses and billing.
