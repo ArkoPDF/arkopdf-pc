@@ -1,0 +1,993 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>15.0</VCProjectVersion>
+    <ProjectGuid>{C50F81E3-EE58-48C2-A6A1-D0A0C11AFFC9}</ProjectGuid>
+    <Keyword>MFCProj</Keyword>
+    <RootNamespace>AmindPDF</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <ProjectName>AmindPDF</ProjectName>
+    
+    <TargetName>ArkoPDF</TargetName>
+    
+    <VcpkgEnabled>false</VcpkgEnabled>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>false</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseOfMfc>Static</UseOfMfc>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Label="ArkoProduct">
+    <ArkoProduct Condition="'$(ArkoProduct)'==''">intl</ArkoProduct>
+  </PropertyGroup>
+  <PropertyGroup Label="ArkoProvider">
+    <ArkoProvider Condition="'$(ArkoProvider)'==''">generic</ArkoProvider>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <LinkIncremental>true</LinkIncremental>
+    <IncludePath>$(ProjectDir);$(ProjectDir)ExternalModule\json\include;$(ProjectDir)ExternalModule\curl;$(ProjectDir)Email\Outlook2010MAPIHeaders;$(ProjectDir)providersdk\include;$(VC_IncludePath);$(WindowsSDK_IncludePath);</IncludePath>
+    <LibraryPath>ExternalModule/curl;$(VC_LibraryPath_x86);$(WindowsSDK_LibraryPath_x86);$(NETFXKitsDir)Lib\um\x86</LibraryPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <LinkIncremental>false</LinkIncremental>
+    <OutDir>$(ProjectDir)..\Release\</OutDir>
+    <OutputPath>$(ProjectDir)..\Release\</OutputPath>
+    <IncludePath>$(ProjectDir);$(ProjectDir)ExternalModule\json\include;$(ProjectDir)ExternalModule\curl;$(ProjectDir)Email\Outlook2010MAPIHeaders;$(ProjectDir)providersdk\include;$(VC_IncludePath);$(WindowsSDK_IncludePath);</IncludePath>
+    <ReferencePath>$(VC_ReferencesPath_x86);</ReferencePath>
+    <LibraryPath>ExternalModule\curl;$(VC_LibraryPath_x86);$(WindowsSDK_LibraryPath_x86);$(NETFXKitsDir)Lib\um\x86</LibraryPath>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <AdditionalOptions Condition="'$(ArkoProvider)'=='official'">/DARK_PROVIDER_OFFICIAL %(AdditionalOptions)</AdditionalOptions>
+      <AdditionalOptions Condition="'$(ArkoProvider)'=='generic'">/DARK_PROVIDER_GENERIC %(AdditionalOptions)</AdditionalOptions>
+      <AdditionalOptions Condition="'$(ArkoProvider)'=='null'">/DARK_PROVIDER_NULL %(AdditionalOptions)</AdditionalOptions>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>Disabled</Optimization>
+      <SDLCheck>false</SDLCheck>
+      <PreprocessorDefinitions>WIN32;DEBUG;_WINDOWS;UNICODE;_INC_VALIDATE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <RuntimeTypeInfo>
+      </RuntimeTypeInfo>
+      <ConformanceMode>false</ConformanceMode>
+      <LanguageStandard>stdcpp14</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <AdditionalDependencies>iphlpapi.lib;netapi32.lib;wininet.lib;ws2_32.lib;winmm.lib;wldap32.lib;userenv.lib;advapi32.lib;mfplat.lib;mfreadwrite.lib;mfuuid.lib;ole32.lib;WindowsApp.lib;</AdditionalDependencies>
+    </Link>
+    <Midl>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <ValidateAllParameters>true</ValidateAllParameters>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </Midl>
+    <ResourceCompile>
+      <Culture>0x0409</Culture>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      
+      <AdditionalIncludeDirectories>$(IntDir);$(VCToolsInstallDir)atlmfc\include;$(WindowsSdkDir)Include\$(WindowsTargetPlatformVersion)\um;$(WindowsSdkDir)Include\$(WindowsTargetPlatformVersion)\shared;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <AdditionalOptions Condition="'$(ArkoProvider)'=='official'">/DARK_PROVIDER_OFFICIAL %(AdditionalOptions)</AdditionalOptions>
+      <AdditionalOptions Condition="'$(ArkoProvider)'=='generic'">/DARK_PROVIDER_GENERIC %(AdditionalOptions)</AdditionalOptions>
+      <AdditionalOptions Condition="'$(ArkoProvider)'=='null'">/DARK_PROVIDER_NULL %(AdditionalOptions)</AdditionalOptions>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>MaxSpeed</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>false</SDLCheck>
+      <PreprocessorDefinitions>WIN32;WINDOWS;NDEBUG;UNICODE;_INC_VALIDATE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <RuntimeTypeInfo>false</RuntimeTypeInfo>
+      <EnforceTypeConversionRules>false</EnforceTypeConversionRules>
+      <ConformanceMode>false</ConformanceMode>
+      <LanguageStandard>stdcpp14</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <AdditionalDependencies>iphlpapi.lib;netapi32.lib;wininet.lib;ws2_32.lib;winmm.lib;wldap32.lib;userenv.lib;advapi32.lib;mfplat.lib;mfreadwrite.lib;mfuuid.lib;ole32.lib;WindowsApp.lib;</AdditionalDependencies>
+    </Link>
+    <Midl>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <ValidateAllParameters>true</ValidateAllParameters>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </Midl>
+    <ResourceCompile>
+      <Culture>0x0409</Culture>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      
+      <AdditionalIncludeDirectories>$(IntDir);$(VCToolsInstallDir)atlmfc\include;$(WindowsSdkDir)Include\$(WindowsTargetPlatformVersion)\um;$(WindowsSdkDir)Include\$(WindowsTargetPlatformVersion)\shared;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="AboutDlg.h" />
+    <ClInclude Include="agent\agent_doc_store.h" />
+    <ClInclude Include="agent\dlg_agent_rename.h" />
+    <ClInclude Include="agent\dlg_agent_plan.h" />
+    <ClInclude Include="agent\agent_path.h" />
+    <ClInclude Include="agent\agent_pdf_util.h" />
+    <ClInclude Include="agent\agent_plan.h" />
+    <ClInclude Include="agent\agent_rename.h" />
+    <ClInclude Include="agent\agent_runner.h" />
+    <ClInclude Include="agent\agent_service.h" />
+    <ClInclude Include="agent\agent_tool.h" />
+    <ClInclude Include="agent\agent_text.h" />
+    <ClInclude Include="AuthCpp\CUiConfigCache.h" />
+    <ClInclude Include="AuthCpp\CUiConfigState.h" />
+    <ClInclude Include="AuthCpp\CTokenStore.h" />
+    <ClInclude Include="agent_ai.h" />
+    <ClInclude Include="AmdEdtAccountDlg.h" />
+    <ClInclude Include="AmdEdtLoginDlg.h" />
+    <ClInclude Include="AmdEdt_NeedLogoutDlg.h" />
+    <ClInclude Include="AmdEdt_OCRProgressDlg.h" />
+    <ClInclude Include="AmdEdt_ProgresseCtrl.h" />
+    <ClInclude Include="AmdEdt_SetDefaultViewer.h" />
+    <ClInclude Include="AmdEdt_Widgets.h" />
+    <ClInclude Include="Amd_Caret.h" />
+    <ClInclude Include="Amd_Define.h" />
+    <ClInclude Include="Amd_FontMapper.h" />
+    <ClInclude Include="Amd_Language.h" />
+    <ClInclude Include="Amd_PageViewImpl.h" />
+    <ClInclude Include="Amd_PrintProvider.h" />
+    <ClInclude Include="Amd_Register.h" />
+    <ClInclude Include="Amd_UndoImpl.h" />
+    <Manifest Include="AmindPDF.manifest" />
+    <ClInclude Include="AmindPDF.h" />
+    <ClInclude Include="AmindPDFDoc.h" />
+    <ClInclude Include="AmindPDFView.h" />
+    <ClInclude Include="annots\annot_undo.h" />
+    <ClInclude Include="annots\dlg_linksetting.h" />
+    <ClInclude Include="annots\dlg_trust.h" />
+    <ClInclude Include="annots\handler_baseannot.h" />
+    <ClInclude Include="annots\handler_comments.h" />
+    <ClInclude Include="annots\handler_ellipse.h" />
+    <ClInclude Include="annots\handler_ink.h" />
+    <ClInclude Include="annots\handler_line.h" />
+    <ClInclude Include="annots\handler_link.h" />
+    <ClInclude Include="annots\handler_polygon.h" />
+    <ClInclude Include="annots\handler_polyline.h" />
+    <ClInclude Include="annots\handler_rectangle.h" />
+    <ClInclude Include="annots\handler_sticknote.h" />
+    <ClInclude Include="annots\module_annots.h" />
+    <ClInclude Include="annots\popup_wnd.h" />
+    <ClInclude Include="annots\tool_comments.h" />
+    <ClInclude Include="annots\tool_ellipse.h" />
+    <ClInclude Include="annots\tool_eraser.h" />
+    <ClInclude Include="annots\tool_ink.h" />
+    <ClInclude Include="annots\tool_line.h" />
+    <ClInclude Include="annots\tool_freetext.h" />
+    <ClInclude Include="annots\tool_stamp.h" />
+    <ClInclude Include="annots\tool_media.h" />
+    <ClInclude Include="annots\media_util.h" />
+    <ClInclude Include="annots\handler_media.h" />
+    <ClInclude Include="annots\media_player_wnd.h" />
+    <ClInclude Include="annots\dlg_media_insert.h" />
+    <ClInclude Include="annots\media_transcode.h" />
+    <ClInclude Include="annots\dlg_media_progress.h" />
+    <ClInclude Include="annots\tool_link.h" />
+    <ClInclude Include="annots\tool_polygon.h" />
+    <ClInclude Include="annots\tool_polyline.h" />
+    <ClInclude Include="annots\tool_rectangle.h" />
+    <ClInclude Include="annots\tool_sticknote.h" />
+    <ClInclude Include="redact\redact_engine.h" />
+    <ClInclude Include="redact\redact_pane.h" />
+    <ClInclude Include="redact\redact_tool.h" />
+    <ClInclude Include="redact\redact_panel.h" />
+    <ClInclude Include="redact\redact_view.h" />
+    <ClInclude Include="redact\redact_dialogs.h" />
+    <ClInclude Include="redact\redact_ui.h" />
+    <ClInclude Include="redact\redact_theme.h" />
+    <ClInclude Include="redact\redact_icons.h" />
+    <ClInclude Include="redact\redact_draw.h" />
+    <ClInclude Include="redact\redact_menu.h" />
+    <ClInclude Include="BlankPageSettingDlg.h" />
+    <ClInclude Include="ChildFrm.h" />
+    <ClInclude Include="Common\DateTime.h" />
+    <ClInclude Include="dlgs_prompt.h" />
+    <ClInclude Include="dlgWelcome.h" />
+    <ClInclude Include="dlg_crossreading.h" />
+    <ClInclude Include="dlg_pdfagent.h" />
+    <ClInclude Include="dlg_transmode.h" />
+    <ClInclude Include="dlg_waitbuy.h" />
+    <ClInclude Include="dlg_widgets.h" />
+    <ClInclude Include="editcontent\editcontent_undo.h" />
+    <ClInclude Include="editcontent\module_editconten.h" />
+    <ClInclude Include="editcontent\pageobj_handler.h" />
+    <ClInclude Include="editcontent\tool_editimage.h" />
+    <ClInclude Include="editcontent\tool_editobj.h" />
+    <ClInclude Include="editcontent\tool_editpara.h" />
+    <ClInclude Include="Email\Amd_emailerros.h" />
+    <ClInclude Include="Email\Amd_emailsender.h" />
+    <ClInclude Include="Email\Amd_emailsettings.h" />
+    <ClInclude Include="Email\Amd_emailutil.h" />
+    <ClInclude Include="Email\Amd_mapiemailsender.h" />
+    <ClInclude Include="Email\Amd_sendmail.h" />
+    <ClInclude Include="Email\MapiStubLibrary\StubUtils.h" />
+    <ClInclude Include="FileMgr\FileDateMgr.h" />
+    <ClInclude Include="FindTextDlg.h" />
+    <ClInclude Include="floatwnd\annot_panes.h" />
+    <ClInclude Include="floatwnd\CMyComboBox.h" />
+    <ClInclude Include="floatwnd\EditFastToolPane.h" />
+    <ClInclude Include="floatwnd\EditImgPane.h" />
+    <ClInclude Include="floatwnd\EditTextPane.h" />
+    <ClInclude Include="floatwnd\floatingpane_place.h" />
+    <ClInclude Include="floatwnd\floatpanebase.h" />
+    <ClInclude Include="floatwnd\freetext_panes.h" />
+    <ClInclude Include="floatwnd\SecurityPane.h" />
+    <ClInclude Include="floatwnd\SelTextPane.h" />
+    <ClInclude Include="floatwnd\SignPane.h" />
+    <ClInclude Include="floatwnd\TranslatePane.h" />
+    <ClInclude Include="framework.h" />
+    <ClInclude Include="homepage.h" />
+    <ClInclude Include="homepage_layout.h" />
+    <ClInclude Include="homepage_item.h" />
+    <ClInclude Include="home\CloudFileList.h" />
+    <ClInclude Include="home\CloudFileWnd.h" />
+    <ClInclude Include="home\dlgCloudFileChanged.h" />
+    <ClInclude Include="home\FileMgrWnd.h" />
+    <ClInclude Include="home\StarFileWnd.h" />
+    <ClInclude Include="internalSDK\iAmdEdt_App.h" />
+    <ClInclude Include="internalSDK\iAmdEdt_Document.h" />
+    <ClInclude Include="internalSDK\iAmdEdt_Events.h" />
+    <ClInclude Include="internalSDK\iAmdEdt_FontMapper.h" />
+    <ClInclude Include="internalSDK\iAmdEdt_Handlers.h" />
+    <ClInclude Include="internalSDK\iAmdEdt_Module.h" />
+    <ClInclude Include="internalSDK\iAmdEdt_Names.h" />
+    <ClInclude Include="internalSDK\iAmdEdt_PageView.h" />
+    <ClInclude Include="internalSDK\iAmdEdt_Printer.h" />
+    <ClInclude Include="internalSDK\iAmdEdt_Tool.h" />
+    <ClInclude Include="MainFrm.h" />
+    <ClInclude Include="MarkdownWnd\ImageCache.h" />
+    <ClInclude Include="MarkdownWnd\MarkdownParser.h" />
+    <ClInclude Include="MarkdownWnd\MarkdownWnd.h" />
+    <ClInclude Include="MultipleDlg.h" />
+    <ClInclude Include="MultipleDlgList.h" />
+    <ClInclude Include="navviews\AddDescDlg.h" />
+    <ClInclude Include="navviews\advschdlgs.h" />
+    <ClInclude Include="navviews\annotlistview.h" />
+    <ClInclude Include="navviews\attachmentview.h" />
+    <ClInclude Include="navviews\bookmarkview.h" />
+    <ClInclude Include="navviews\catalogview.h" />
+    <ClInclude Include="navviews\layerview.h" />
+    <ClInclude Include="navviews\pagethumbview.h" />
+    <ClInclude Include="navviews\searchview.h" />
+    <ClInclude Include="NewClassicDlg.h" />
+    <ClInclude Include="online\online.h" />
+    <ClInclude Include="Output_CreatePDFOutPutDlg.h" />
+    <ClInclude Include="pagedesign\bates_dlg.h" />
+    <ClInclude Include="pagedesign\bates_preview.h" />
+    <ClInclude Include="pagedesign\hf_dlg.h" />
+    <ClInclude Include="pagedesign\hf_previerw.h" />
+    <ClInclude Include="pagedesign\pagecrop_dlg.h" />
+    <ClInclude Include="pagedesign\pagecrop_preview.h" />
+    <ClInclude Include="pagedesign\pagenumber_date_setting_dlg.h" />
+    <ClInclude Include="pagedesign\pd_bg_dlg.h" />
+    <ClInclude Include="pagedesign\pd_bg_preview.h" />
+    <ClInclude Include="PagerangeDlg.h" />
+    <ClInclude Include="PasswordProtectionDlg.h" />
+    <ClInclude Include="PasswordSaveHintDlg.h" />
+    <ClInclude Include="pch.h" />
+    <ClInclude Include="PDF2ImgDlg.h" />
+    <ClInclude Include="pdfnavpanel.h" />
+    <ClInclude Include="pdfview.h" />
+    <ClInclude Include="PDSDK\include\ipdf_android.h" />
+    <ClInclude Include="PDSDK\include\ipdf_annots.h" />
+    <ClInclude Include="PDSDK\include\ipdf_attatchment.h" />
+    <ClInclude Include="PDSDK\include\ipdf_base.h" />
+    <ClInclude Include="optimizer\opt_dlg.h" />
+    <ClInclude Include="optimizer\opt_draw.h" />
+    <ClInclude Include="optimizer\opt_engine.h" />
+    <ClInclude Include="ocr_local\DoubleLayerDlg.h" />
+    <ClInclude Include="ocr_local\LangCap.h" />
+    <ClInclude Include="ocr_local\LocalOcr.h" />
+    <ClInclude Include="ocr_local\OcrDlg.h" />
+    <ClInclude Include="ocr_local\WinOcrEngine.h" />
+    <ClInclude Include="optimizer\opt_icons.h" />
+    <ClInclude Include="optimizer\opt_settings.h" />
+    <ClInclude Include="optimizer\opt_theme.h" />
+    <ClInclude Include="scanner\scan_dlg.h" />
+    <ClInclude Include="scanner\scan_draw.h" />
+    <ClInclude Include="scanner\scan_icons.h" />
+    <ClInclude Include="scanner\scan_image.h" />
+    <ClInclude Include="scanner\scan_session.h" />
+    <ClInclude Include="scanner\scan_theme.h" />
+    <ClInclude Include="scanner\scan_twain.h" />
+    <ClInclude Include="scanner\scan_types.h" />
+    <ClInclude Include="scanner\twain.h" />
+    <ClInclude Include="PDSDK\include\ipdf_optimizer.h" />
+    <ClInclude Include="PDSDK\include\ipdf_bookmark.h" />
+    <ClInclude Include="PDSDK\include\ipdf_document.h" />
+    <ClInclude Include="PDSDK\include\ipdf_page.h" />
+    <ClInclude Include="PDSDK\include\ipdf_pageobject.h" />
+    <ClInclude Include="PDSDK\include\ipdf_pageprocess.h" />
+    <ClInclude Include="PDSDK\include\ipdf_pagetext.h" />
+    <ClInclude Include="PDSDK\include\ipdf_paragraph.h" />
+    <ClInclude Include="PDSDK\include\ipdf_render.h" />
+    <ClInclude Include="PDSDK\include\ipdf_sign.h" />
+    <ClInclude Include="PhotoBookView.h" />
+    <ClInclude Include="PPO_ExtractPageRangeDlg.h" />
+    <ClInclude Include="PPO_InsertBlankPagesDlg.h" />
+    <ClInclude Include="PPO_InsertFilesDlg.h" />
+    <ClInclude Include="PPO_ReplacePagesDlg.h" />
+    <ClInclude Include="PPO_Undo.h" />
+    <ClInclude Include="Printer\baseprinter.h" />
+    <ClInclude Include="Printer\dlgbooklet.h" />
+    <ClInclude Include="Printer\batchprint.h" />
+    <ClInclude Include="Plugin\plugin_ids.h" />
+    <ClInclude Include="Plugin\plugin_installer.h" />
+    <ClInclude Include="Plugin\plugin_loader.h" />
+    <ClInclude Include="Plugin\plugin_manifest.h" />
+    <ClInclude Include="Plugin\plugin_revocation.h" />
+    <ClInclude Include="Plugin\plugin_task_host.h" />
+    <ClInclude Include="Plugin\plugin_catalog.h" />
+    <ClInclude Include="Plugin\plugin_trust.h" />
+    <ClInclude Include="Plugin\plugin_local_state.h" />
+    <ClInclude Include="Plugin\plugin_manager.h" />
+    <ClInclude Include="Plugin\plugin_prompt_dlg.h" />
+    <ClInclude Include="Plugin\plugin_registry.h" />
+    <ClInclude Include="Plugin\plugin_widgets.h" />
+    <ClInclude Include="Plugin\plugin_draw.h" />
+    <ClInclude Include="internalSDK\iAmdEdt_DlgWidgets.h" />
+    <ClInclude Include="Plugin\plugin_ui.h" />
+    <ClInclude Include="internalSDK\iAmdEdt_Panel.h" />
+    <ClInclude Include="internalSDK\iAmdEdt_UiEntry.h" />
+    <ClInclude Include="..\pluginsdk\amdplugin.h" />
+    <ClInclude Include="Printer\dlgmultiple.h" />
+    <ClInclude Include="Printer\dlgpassword.h" />
+    <ClInclude Include="Printer\dlgprinter.h" />
+    <ClInclude Include="Printer\dlgscale.h" />
+    <ClInclude Include="Printer\dlgtilelarge.h" />
+    <ClInclude Include="Printer\listbox.h" />
+    <ClInclude Include="Printer\pdfprint.h" />
+    <ClInclude Include="Printer\printmgrex.h" />
+    <ClInclude Include="Printer\process.h" />
+    <ClInclude Include="Printer\prt_define.h" />
+    <ClInclude Include="Printer\prt_sliderctrl.h" />
+    <ClInclude Include="Printer\prt_static.h" />
+    <ClInclude Include="Printer\prt_uiwiget.h" />
+    <ClInclude Include="Printer\ptpreview.h" />
+    <ClInclude Include="Printer\ptprocess.h" />
+    <ClInclude Include="Printer\quietprinter.h" />
+    <ClInclude Include="Properties_DocInfoDlg.h" />
+    <ClInclude Include="Properties_DocSecurityDlg.h" />
+    <ClInclude Include="Properties_DocumentPropertiesDlg.h" />
+    <ClInclude Include="QueryPaymentDlg.h" />
+    <ClInclude Include="QueryPaymentFailDlg.h" />
+    <ClInclude Include="RenameDlg.h" />
+    <ClInclude Include="Resource.h" />
+    <ClInclude Include="RestartDlg.h" />
+    <ClInclude Include="rightpanel.h" />
+    <ClInclude Include="rightpanel\AmdEdt_FindResultView.h" />
+    <ClInclude Include="rightpanel\AiMindMapCanvas.h" />
+    <ClInclude Include="rightpanel\aipanel\AiPanelTheme.h" />
+    <ClInclude Include="rightpanel\aipanel\AiIconSet.h" />
+    <ClInclude Include="rightpanel\aipanel\AiSegmentedBar.h" />
+    <ClInclude Include="rightpanel\aipanel\AiPlaceholderEdit.h" />
+    <ClInclude Include="rightpanel\aipanel\AiTranscriptView.h" />
+    <ClInclude Include="rightpanel\AmdEdt_AiChatView.h" />
+    <ClInclude Include="rightpanel\AmdEdt_TranslateView.h" />
+    <ClInclude Include="rightpanel\colorpanel.h" />
+    <ClInclude Include="rightpanel\rightpanelbtns.h" />
+    <ClInclude Include="SaveArtSettingDlg.h" />
+    <ClInclude Include="SelectFolderDlg.h" />
+    <ClInclude Include="SelectLanDlg.h" />
+    <ClInclude Include="showview.h" />
+    <ClInclude Include="sign\module_sign.h" />
+    <ClInclude Include="sign\sign_place_dlg.h" />
+    <ClInclude Include="sign\sign_place_draw.h" />
+    <ClInclude Include="sign\sign_place_img.h" />
+    <ClInclude Include="sign\sign_place_input.h" />
+    <ClInclude Include="sign\sign_place_tool.h" />
+    <ClInclude Include="sign_digital\sign_crypto.h" />
+    <ClInclude Include="sign_digital\sign_dialogs.h" />
+    <ClInclude Include="sign_digital\sign_panel.h" />
+    <ClInclude Include="sign_digital\sign_view.h" />
+    <ClInclude Include="sign_digital\sign_menu.h" />
+    <ClInclude Include="sign_digital\sign_tool.h" />
+    <ClInclude Include="sign_digital\sign_annot_handler.h" />
+    <ClInclude Include="sign_digital\sign_icons.h" />
+    <ClInclude Include="compare\compare_engine.h" />
+    <ClInclude Include="compare\compare_ui.h" />
+    <ClInclude Include="compare\compare_view.h" />
+
+
+    <ClInclude Include="SkinMgr\SkinMgr.h" />
+    <ClInclude Include="SplitOutputDlg.h" />
+    <ClInclude Include="SplitPDFDlg.h" />
+    <ClInclude Include="targetver.h" />
+    <ClInclude Include="textpage\module_textpage.h" />
+    <ClInclude Include="textpage\tool_seltext.h" />
+    <ClInclude Include="titlebar\mainfrm_titlebtns.h" />
+    <ClInclude Include="titlebar\mainfrm_titletabbar.h" />
+    <ClInclude Include="toolpane\filelistBtn.h" />
+    <ClInclude Include="toolpane\filelistWnd.h" />
+    <ClInclude Include="toolpane\floattoolbar.h" />
+    <ClInclude Include="toolpane\customtoolbar.h" />
+    <ClInclude Include="toolpane\customfloatbar.h" />
+    <ClInclude Include="toolpane\floatbar.h" />
+    <ClInclude Include="toolpane\filefloatbar.h" />
+    <ClInclude Include="toolpane\zoomfloatbar.h" />
+    <ClInclude Include="toolpane\tabfloatbar.h" />
+    <ClInclude Include="toolpane\floatbars.h" />
+    <ClInclude Include="toolpane\maintoolbar.h" />
+    <ClInclude Include="toolpane\maintoolpane.h" />
+    <ClInclude Include="toolpane\maintoolpane_btns.h" />
+    <ClInclude Include="Tool_Hand.h" />
+    <ClInclude Include="Translator.h" />
+    <ClInclude Include="TransPromptDlg.h" />
+    <ClInclude Include="ui_style.h" />
+    <ClInclude Include="Updater\AmdEdt_Updater.h" />
+    <ClInclude Include="Updater\dlgAlphaTestExpried.h" />
+    <ClInclude Include="Utilities.h" />
+    <ClInclude Include="VeriyCodeDlg.h" />
+    <ClInclude Include="WatermarkExistDlg.h" />
+    <ClInclude Include="WatermarkPositionDlg.h" />
+    <ClInclude Include="watermarksettinDlg.h" />
+    <ClInclude Include="WatrermarkApperanceDlg.h" />
+    <ClInclude Include="widgets\editctrl.h" />
+    <ClInclude Include="widgets\menu.h" />
+    <ClInclude Include="widgets\roundtipwnd.h" />
+    <ClInclude Include="widgets\scrollbar.h" />
+    <ClInclude Include="widgets\soft_shadow.h" />
+    <ClInclude Include="widgets\treectrl.h" />
+    <ClInclude Include="WXLogingDlg.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="AboutDlg.cpp" />
+    
+    <ClCompile Include="AuthCpp\CUiConfigCache.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">NotUsing</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="AuthCpp\CUiConfigState.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">NotUsing</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="AuthCpp\CTokenStore.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">NotUsing</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">NotUsing</PrecompiledHeader>
+    </ClCompile>
+    
+    <ClCompile Include="ExternalModule\json\jsoncpp.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">NotUsing</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="agent\agent_doc_store.cpp" />
+    <ClCompile Include="agent\agent_doc_command.cpp" />
+    <ClCompile Include="agent\agent_export.cpp" />
+    <ClCompile Include="agent\agent_export_archive.cpp" />
+    <ClCompile Include="agent\agent_export_doc.cpp" />
+    <ClCompile Include="agent\agent_export_image.cpp" />
+    <ClCompile Include="agent\agent_export_pdf.cpp" />
+    <ClCompile Include="agent\agent_export_util.cpp" />
+    <ClCompile Include="agent\agent_image_util.cpp" />
+    <ClCompile Include="agent\agent_zip.cpp" />
+    <ClCompile Include="agent\agent_ui.cpp" />
+    <ClCompile Include="agent\agent_theme.cpp" />
+    <ClCompile Include="agent\dlg_agent_rename.cpp" />
+    <ClCompile Include="agent\dlg_agent_plan.cpp" />
+    <ClCompile Include="agent\agent_path.cpp" />
+    <ClCompile Include="agent\agent_pdf_util.cpp" />
+    <ClCompile Include="agent\agent_plan.cpp" />
+    <ClCompile Include="agent\agent_rename.cpp" />
+    <ClCompile Include="agent\agent_runner.cpp" />
+    <ClCompile Include="agent\agent_service.cpp" />
+    <ClCompile Include="agent\agent_tools.cpp" />
+    <ClCompile Include="agent_ai.cpp" />
+    <ClCompile Include="AmdEdtAccountDlg.cpp" />
+    <ClCompile Include="AmdEdtLoginDlg.cpp" />
+    <ClCompile Include="AmdEdt_MousePtMgr.cpp" />
+    <ClCompile Include="AmdEdt_NeedLogoutDlg.cpp" />
+    <ClCompile Include="AmdEdt_OCRProgressDlg.cpp" />
+    <ClCompile Include="AmdEdt_ProgresseCtrl.cpp" />
+    <ClCompile Include="AmdEdt_SetDefaultViewer.cpp" />
+    <ClCompile Include="AmdEdt_Widgets.cpp" />
+    <ClCompile Include="Amd_AppImpl.cpp" />
+    <ClCompile Include="Amd_Caret.cpp" />
+    <ClCompile Include="Amd_DocImpl.cpp" />
+    <ClCompile Include="Amd_FontMapper.cpp" />
+    <ClCompile Include="Amd_Language.cpp" />
+    <ClCompile Include="Amd_PageViewImpl.cpp" />
+    <ClCompile Include="Amd_PrintProvider.cpp" />
+    <ClCompile Include="Amd_Register.cpp" />
+    <ClCompile Include="Amd_RenderEvents.cpp" />
+    <ClCompile Include="Amd_UndoImpl.cpp" />
+    <ClCompile Include="AmindPDF.cpp" />
+    <ClCompile Include="AmindPDFDoc.cpp" />
+    <ClCompile Include="AmindPDFView.cpp" />
+    <ClCompile Include="annots\annot_undo.cpp" />
+    <ClCompile Include="annots\dlg_linksetting.cpp" />
+    <ClCompile Include="annots\dlg_trust.cpp" />
+    <ClCompile Include="annots\handler_baseannot.cpp" />
+    <ClCompile Include="annots\handler_comments.cpp" />
+    <ClCompile Include="annots\handler_ellipse.cpp" />
+    <ClCompile Include="annots\handler_ink.cpp" />
+    <ClCompile Include="annots\handler_line.cpp" />
+    <ClCompile Include="annots\handler_link.cpp" />
+    <ClCompile Include="annots\handler_polygon.cpp" />
+    <ClCompile Include="annots\handler_polyline.cpp" />
+    <ClCompile Include="annots\handler_rectangle.cpp" />
+    <ClCompile Include="annots\handler_sticknot.cpp" />
+    <ClCompile Include="annots\module_annots.cpp" />
+    <ClCompile Include="annots\popup_wnd.cpp" />
+    <ClCompile Include="annots\tool_comments.cpp" />
+    <ClCompile Include="annots\tool_ellipse.cpp" />
+    <ClCompile Include="annots\tool_eraser.cpp" />
+    <ClCompile Include="annots\tool_ink.cpp" />
+    <ClCompile Include="annots\tool_line.cpp" />
+    <ClCompile Include="annots\tool_freetext.cpp" />
+    <ClCompile Include="annots\tool_stamp.cpp" />
+    <ClCompile Include="annots\tool_media.cpp" />
+    <ClCompile Include="annots\media_util.cpp" />
+    <ClCompile Include="annots\handler_media.cpp" />
+    <ClCompile Include="annots\media_player_wnd.cpp" />
+    <ClCompile Include="annots\dlg_media_insert.cpp" />
+    <ClCompile Include="annots\media_transcode.cpp" />
+    <ClCompile Include="annots\dlg_media_progress.cpp" />
+    <ClCompile Include="annots\tool_link.cpp" />
+    <ClCompile Include="annots\tool_polygon.cpp" />
+    <ClCompile Include="annots\tool_polyline.cpp" />
+    <ClCompile Include="annots\tool_rectangle.cpp" />
+    <ClCompile Include="annots\tool_sticknote.cpp" />
+    <ClCompile Include="redact\redact_engine.cpp" />
+    <ClCompile Include="redact\redact_pane.cpp" />
+    <ClCompile Include="redact\redact_tool.cpp" />
+    <ClCompile Include="redact\redact_panel.cpp" />
+    <ClCompile Include="redact\redact_view.cpp" />
+    <ClCompile Include="redact\redact_dialogs.cpp" />
+    <ClCompile Include="redact\redact_ui.cpp" />
+    <ClCompile Include="redact\redact_theme.cpp" />
+    <ClCompile Include="redact\redact_icons.cpp" />
+    <ClCompile Include="redact\redact_draw.cpp" />
+    <ClCompile Include="redact\redact_menu.cpp" />
+    <ClCompile Include="BlankPageSettingDlg.cpp" />
+    <ClCompile Include="ChildFrm.cpp" />
+    <ClCompile Include="Common\DateTime.cpp" />
+    
+    <ClCompile Include="dlgs_prompt.cpp" />
+    <ClCompile Include="dlgWelcome.cpp" />
+    <ClCompile Include="firstrun_wizard.cpp" />
+    <ClCompile Include="dlg_crossreading.cpp" />
+    <ClCompile Include="dlg_pdfagent.cpp" />
+    <ClCompile Include="dlg_transmode.cpp" />
+    <ClCompile Include="dlg_waitbuy.cpp" />
+    <ClCompile Include="dlg_widgets.cpp" />
+    <ClCompile Include="editcontent\editcontent_undo.cpp" />
+    <ClCompile Include="editcontent\module_editconten.cpp" />
+    <ClCompile Include="editcontent\pageobj_handler.cpp" />
+    <ClCompile Include="editcontent\tool_editimage.cpp" />
+    <ClCompile Include="editcontent\tool_editobj.cpp" />
+    <ClCompile Include="editcontent\tool_editpara.cpp" />
+    <ClCompile Include="Email\Amd_emailsender.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Use</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="Email\Amd_emailsettings.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Use</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="Email\Amd_emailutil.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">NotUsing</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="Email\Amd_mapiemailsender.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Use</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="Email\Amd_sendmail.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Use</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="Email\MapiStubLibrary\MapiStubLibrary.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">NotUsing</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="Email\MapiStubLibrary\StubUtils.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">NotUsing</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="FileMgr\FileDateMgr.cpp" />
+    <ClCompile Include="FindTextDlg.cpp" />
+    <ClCompile Include="floatwnd\annot_panes.cpp" />
+    <ClCompile Include="floatwnd\CMyComboBox.cpp" />
+    <ClCompile Include="floatwnd\EditFastToolPane.cpp" />
+    <ClCompile Include="floatwnd\EditImgPane.cpp" />
+    <ClCompile Include="floatwnd\EditTextPane.cpp" />
+    <ClCompile Include="floatwnd\floatpanebase.cpp" />
+    <ClCompile Include="floatwnd\freetext_panes.cpp" />
+    <ClCompile Include="floatwnd\SecurityPane.cpp" />
+    <ClCompile Include="floatwnd\SelTextPane.cpp" />
+    <ClCompile Include="floatwnd\SignPane.cpp" />
+    <ClCompile Include="floatwnd\TranslatePane.cpp" />
+    <ClCompile Include="homepage.cpp" />
+    <ClCompile Include="homepage_layout.cpp" />
+    <ClCompile Include="homepage_item.cpp" />
+    <ClCompile Include="home\CloudFileList.cpp" />
+    <ClCompile Include="home\CloudFileWnd.cpp" />
+    <ClCompile Include="home\dlgCloudFileChanged.cpp" />
+    <ClCompile Include="home\FileMgrWnd.cpp" />
+    <ClCompile Include="home\StarFileWnd.cpp" />
+    <ClCompile Include="MainFrm.cpp" />
+    <ClCompile Include="MarkdownWnd\ImageCache.cpp" />
+    <ClCompile Include="MarkdownWnd\MarkdownParser.cpp" />
+    <ClCompile Include="MarkdownWnd\MarkdownWnd.cpp" />
+    <ClCompile Include="MultipleDlg.cpp" />
+    <ClCompile Include="MultipleDlgList.cpp" />
+    <ClCompile Include="optimizer\opt_dlg.cpp" />
+    <ClCompile Include="optimizer\opt_draw.cpp" />
+    <ClCompile Include="optimizer\opt_engine.cpp" />
+    <ClCompile Include="ocr_local\LocalOcr.cpp" />
+    <ClCompile Include="ocr_local\OcrDlg.cpp" />
+    <ClCompile Include="ocr_local\WinOcrEngine.cpp">
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="ocr_local\DoubleLayerDlg.cpp" />
+    <ClCompile Include="ocr_local\LangCap.cpp" />
+    <ClCompile Include="optimizer\opt_icons.cpp" />
+    <ClCompile Include="optimizer\opt_settings.cpp" />
+    <ClCompile Include="optimizer\opt_theme.cpp" />
+    <ClCompile Include="scanner\scan_dlg.cpp" />
+    <ClCompile Include="scanner\scan_draw.cpp" />
+    <ClCompile Include="scanner\scan_icons.cpp" />
+    <ClCompile Include="scanner\scan_image.cpp" />
+    <ClCompile Include="scanner\scan_session.cpp" />
+    <ClCompile Include="scanner\scan_theme.cpp" />
+    <ClCompile Include="scanner\scan_twain.cpp" />
+    <ClCompile Include="scanner\scan_types.cpp" />
+    <ClCompile Include="navviews\AddDescDlg.cpp" />
+    <ClCompile Include="navviews\advschdlgs.cpp" />
+    <ClCompile Include="navviews\annotlistview.cpp" />
+    <ClCompile Include="navviews\attachmentview.cpp" />
+    <ClCompile Include="navviews\bookmarkview.cpp" />
+    <ClCompile Include="navviews\catalogview.cpp" />
+    <ClCompile Include="navviews\layerview.cpp" />
+    <ClCompile Include="navviews\pagethumbview.cpp" />
+    <ClCompile Include="navviews\searchview.cpp" />
+    <ClCompile Include="NewClassicDlg.cpp" />
+    <ClCompile Include="providersdk\src\Types.cpp" />
+    <ClCompile Include="providersdk\src\Text.cpp" />
+    <ClCompile Include="providersdk\src\Log.cpp" />
+    <ClCompile Include="providersdk\src\SiteInfo.cpp" />
+    <ClCompile Include="providersdk\src\UiConfig.cpp" />
+    <ClCompile Include="providersdk\src\Errors.cpp" />
+    <ClCompile Include="providersdk\src\LegacyTransportStubs.cpp" Condition="'$(ArkoProvider)'!='official'" />
+    <ClCompile Include="TransLang.cpp" />
+    <ClCompile Include="providers\null\NullProvider.cpp" Condition="'$(ArkoProvider)'=='null'" />
+    <ClCompile Include="providers\generic\GenericConfig.cpp" Condition="'$(ArkoProvider)'=='generic'" />
+    <ClCompile Include="providers\generic\GenericHttp.cpp" Condition="'$(ArkoProvider)'!='null'" />
+    <ClCompile Include="providers\generic\GenericAccount.cpp" Condition="'$(ArkoProvider)'=='generic'" />
+    <ClCompile Include="providers\generic\GenericProvider.cpp" Condition="'$(ArkoProvider)'=='generic'" />
+    <ClCompile Include="providers\generic\GenericCloud.cpp" Condition="'$(ArkoProvider)'!='null'" />
+    <ClCompile Include="providers\generic\GenericConvert.cpp" Condition="'$(ArkoProvider)'=='generic'" />
+    <ClCompile Include="providers\generic\GenericAi.cpp" Condition="'$(ArkoProvider)'=='generic'" />
+    <ClCompile Include="providers\generic\GenericTranslate.cpp" Condition="'$(ArkoProvider)'=='generic'" />
+    <ClCompile Include="Output_CreatePDFOutPutDlg.cpp" />
+    <ClCompile Include="pagedesign\bates_dlg.cpp" />
+    <ClCompile Include="pagedesign\bates_preview.cpp" />
+    <ClCompile Include="pagedesign\hf_dlg.cpp" />
+    <ClCompile Include="pagedesign\hf_previerw.cpp" />
+    <ClCompile Include="pagedesign\pagecrop_dlg.cpp" />
+    <ClCompile Include="pagedesign\pagecrop_preview.cpp" />
+    <ClCompile Include="pagedesign\pagenumber_date_setting_dlg.cpp" />
+    <ClCompile Include="pagedesign\pd_bg_dlg.cpp" />
+    <ClCompile Include="pagedesign\pd_bg_preview.cpp" />
+    <ClCompile Include="PagerangeDlg.cpp" />
+    <ClCompile Include="PasswordProtectionDlg.cpp" />
+    <ClCompile Include="PasswordSaveHintDlg.cpp" />
+    <ClCompile Include="pch.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="PDF2ImgDlg.cpp" />
+    <ClCompile Include="pdfnavpanel.cpp" />
+    <ClCompile Include="pdfview.cpp" />
+    <ClCompile Include="pdfview_oncmd.cpp" />
+    <ClCompile Include="PhotoBookView.cpp" />
+    <ClCompile Include="PPO_ExtractPageRangeDlg.cpp" />
+    <ClCompile Include="PPO_InsertBlankPagesDlg.cpp" />
+    <ClCompile Include="PPO_InsertFilesDlg.cpp" />
+    <ClCompile Include="PPO_ReplacePagesDlg.cpp" />
+    <ClCompile Include="PPO_Undo.cpp" />
+    <ClCompile Include="Printer\baseprinter.cpp" />
+    <ClCompile Include="Printer\batchprint.cpp" />
+    <ClCompile Include="Plugin\plugin_installer.cpp" />
+    <ClCompile Include="Plugin\plugin_loader.cpp" />
+    
+    <ClCompile Include="Plugin\plugin_trust.cpp" />
+    <ClCompile Include="Plugin\plugin_task_host.cpp" />
+    <ClCompile Include="Plugin\plugin_catalog.cpp" />
+    <ClCompile Include="Plugin\plugin_revocation.cpp" />
+    <ClCompile Include="Plugin\plugin_manifest.cpp">
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    
+    <ClCompile Include="Plugin\third_party\tweetnacl\tweetnacl.c">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">NotUsing</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">NotUsing</PrecompiledHeader>
+      <PreprocessorDefinitions>randombytes=amd_tweetnacl_randombytes_unused;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="Plugin\third_party\tweetnacl\randombytes_stub.c">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">NotUsing</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="Plugin\plugin_local_state.cpp" />
+    <ClCompile Include="Plugin\plugin_manager.cpp" />
+    <ClCompile Include="Plugin\plugin_prompt_dlg.cpp" />
+    <ClCompile Include="Plugin\plugin_registry.cpp" />
+    <ClCompile Include="Plugin\plugin_widgets.cpp" />
+    <ClCompile Include="Plugin\plugin_draw.cpp" />
+    <ClCompile Include="Plugin\plugin_ui.cpp" />
+    <ClCompile Include="Printer\dlgbooklet.cpp" />
+    <ClCompile Include="Printer\dlgmultiple.cpp" />
+    <ClCompile Include="Printer\dlgpassword.cpp" />
+    <ClCompile Include="Printer\dlgprinter.cpp" />
+    <ClCompile Include="Printer\dlgscale.cpp" />
+    <ClCompile Include="Printer\dlgtilelarge.cpp" />
+    <ClCompile Include="Printer\pagelayout.cpp" />
+    <ClCompile Include="Printer\pdfprint.cpp" />
+    <ClCompile Include="Printer\printerprogressctrl.cpp" />
+    <ClCompile Include="Printer\printmgrex.cpp" />
+    <ClCompile Include="Printer\process.cpp" />
+    <ClCompile Include="Printer\prt_define.cpp" />
+    <ClCompile Include="Printer\prt_listbox.cpp" />
+    <ClCompile Include="Printer\prt_sliderctrl.cpp" />
+    <ClCompile Include="Printer\prt_static.cpp" />
+    <ClCompile Include="Printer\prt_uiwiget.cpp" />
+    <ClCompile Include="Printer\ptpreview.cpp" />
+    <ClCompile Include="Printer\ptprocess.cpp" />
+    <ClCompile Include="Printer\quietprinter.cpp" />
+    <ClCompile Include="Printer\readerpause.cpp" />
+    <ClCompile Include="Printer\rendercontext.cpp" />
+    <ClCompile Include="Properties_DocInfoDlg.cpp" />
+    <ClCompile Include="Properties_DocSecurityDlg.cpp" />
+    <ClCompile Include="Properties_DocumentPropertiesDlg.cpp" />
+    <ClCompile Include="QueryPaymentDlg.cpp" />
+    <ClCompile Include="QueryPaymentFailDlg.cpp" />
+    <ClCompile Include="RenameDlg.cpp" />
+    <ClCompile Include="RestartDlg.cpp" />
+    <ClCompile Include="rightpanel.cpp" />
+    <ClCompile Include="rightpanel\AmdEdt_FindResultView.cpp" />
+    <ClCompile Include="rightpanel\AiMindMapCanvas.cpp" />
+    <ClCompile Include="rightpanel\aipanel\AiPanelTheme.cpp" />
+    <ClCompile Include="rightpanel\aipanel\AiIconSet.cpp" />
+    <ClCompile Include="rightpanel\aipanel\AiSegmentedBar.cpp" />
+    <ClCompile Include="rightpanel\aipanel\AiPlaceholderEdit.cpp" />
+    <ClCompile Include="rightpanel\aipanel\AiTranscriptView.cpp" />
+    <ClCompile Include="rightpanel\AmdEdt_AiChatView.cpp" />
+    <ClCompile Include="rightpanel\AmdEdt_TranslateView.cpp" />
+    <ClCompile Include="rightpanel\colorpanel.cpp" />
+    <ClCompile Include="rightpanel\rightpanelbtns.cpp" />
+    <ClCompile Include="SaveArtSettingDlg.cpp" />
+    <ClCompile Include="SelectFolderDlg.cpp" />
+    <ClCompile Include="SelectLanDlg.cpp" />
+    <ClCompile Include="showview.cpp" />
+    <ClCompile Include="sign\module_sign.cpp" />
+    <ClCompile Include="sign\sign_place_dlg.cpp" />
+    <ClCompile Include="sign\sign_place_draw.cpp" />
+    <ClCompile Include="sign\sign_place_img.cpp" />
+    <ClCompile Include="sign\sign_place_input.cpp" />
+    <ClCompile Include="sign\sign_place_tool.cpp" />
+    <ClCompile Include="sign_digital\sign_crypto.cpp">
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="sign_digital\sign_dialogs.cpp" />
+    <ClCompile Include="sign_digital\sign_panel.cpp" />
+    <ClCompile Include="sign_digital\sign_view.cpp" />
+    <ClCompile Include="sign_digital\sign_menu.cpp" />
+    <ClCompile Include="sign_digital\sign_tool.cpp" />
+    <ClCompile Include="sign_digital\sign_annot_handler.cpp" />
+    <ClCompile Include="sign_digital\sign_icons.cpp" />
+    <ClCompile Include="compare\compare_engine.cpp" />
+    <ClCompile Include="compare\compare_ui.cpp" />
+    <ClCompile Include="compare\compare_view.cpp" />
+    <ClCompile Include="compare\compare_setup.cpp" />
+
+
+    <ClCompile Include="SkinMgr\SkinMgr.cpp" />
+    <ClCompile Include="SplitOutputDlg.cpp" />
+    <ClCompile Include="SplitPDFDlg.cpp" />
+    <ClCompile Include="textpage\module_textpage.cpp" />
+    <ClCompile Include="textpage\tool_seltext.cpp" />
+    <ClCompile Include="titlebar\mainfrm_titlebar.cpp" />
+    <ClCompile Include="titlebar\mainfrm_titlebtns.cpp" />
+    <ClCompile Include="titlebar\mainfrm_titletabbar.cpp" />
+    <ClCompile Include="toolpane\filelistBtn.cpp" />
+    <ClCompile Include="toolpane\filelistWnd.cpp" />
+    <ClCompile Include="toolpane\floattoolbar.cpp" />
+    <ClCompile Include="toolpane\customtoolbar.cpp" />
+    <ClCompile Include="toolpane\customfloatbar.cpp" />
+    <ClCompile Include="toolpane\floatbar.cpp" />
+    <ClCompile Include="toolpane\filefloatbar.cpp" />
+    <ClCompile Include="toolpane\zoomfloatbar.cpp" />
+    <ClCompile Include="toolpane\tabfloatbar.cpp" />
+    <ClCompile Include="toolpane\floatbars.cpp" />
+    <ClCompile Include="toolpane\maintoolbar.cpp" />
+    <ClCompile Include="toolpane\maintoolpane.cpp" />
+    <ClCompile Include="toolpane\maintoolpane_btns.cpp" />
+    <ClCompile Include="Tool_Hand.cpp" />
+    <ClCompile Include="TransPromptDlg.cpp" />
+    <ClCompile Include="Updater\AmdEdt_Updater.cpp" />
+    <ClCompile Include="Updater\dlgAlphaTestExpried.cpp" />
+    <ClCompile Include="Updater\httpdownloader.cpp" />
+    <ClCompile Include="Utilities.cpp" />
+    <ClCompile Include="VeriyCodeDlg.cpp" />
+    <ClCompile Include="WatermarkExistDlg.cpp" />
+    <ClCompile Include="WatermarkPositionDlg.cpp" />
+    <ClCompile Include="watermarksettinDlg.cpp" />
+    <ClCompile Include="WatrermarkApperanceDlg.cpp" />
+    <ClCompile Include="widgets\editctrl.cpp" />
+    <ClCompile Include="widgets\menu.cpp" />
+    <ClCompile Include="widgets\roundtipwnd.cpp" />
+    <ClCompile Include="widgets\scrollbar.cpp" />
+    <ClCompile Include="widgets\soft_shadow.cpp" />
+    <ClCompile Include="widgets\treectrl.cpp" />
+    <ClCompile Include="WXLogingDlg.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="AmindPDF.reg" />
+    <None Include="res\AboutBoxIcons.pdf" />
+    <None Include="res\AccountPaneIcons.pdf" />
+    <None Include="res\addtext.cur" />
+    <None Include="res\AI_AgnetIcons.pdf" />
+    <None Include="res\AI_MenuIcons.pdf" />
+    <None Include="res\AmindPDF.rc2" />
+    <None Include="res\AnnotColorPane_CheckIcon.pdf" />
+    <None Include="res\AnnotContextPane.pdf" />
+    <None Include="res\AnnotPopupIcons.pdf" />
+    <None Include="res\BackgroundMenu.pdf" />
+    <None Include="res\BatesNMenu.pdf" />
+    <None Include="res\BookmarkIcons.pdf" />
+    <None Include="res\catch.cur" />
+    <None Include="res\Check_LayoutMode.pdf" />
+    <None Include="res\Cross.cur" />
+    <None Include="res\CrossReadingDlgIcons.pdf" />
+    <None Include="res\cursor1.cur" />
+    <None Include="res\cursor\Cross.cur" />
+    <None Include="res\cursor\cursor4.cur" />
+    <None Include="res\cursor\eraser.cur" />
+    <None Include="res\cursor\HBeam.cur" />
+    <None Include="res\cursor\highlight.cur" />
+    <None Include="res\cursor\pencil.cur" />
+    <None Include="res\cursor\Pointer.cur" />
+    <None Include="res\cursor\Select.cur" />
+    <None Include="res\cursor\selectcopy.cur" />
+    <None Include="res\cursor\selectdrag.cur" />
+    <None Include="res\cursor\selectnodrag.cur" />
+    <None Include="res\cursor\sizeall.cur" />
+    <None Include="res\cursor\sizenesw.cur" />
+    <None Include="res\cursor\sizens.cur" />
+    <None Include="res\cursor\sizenwse.cur" />
+    <None Include="res\cursor\sizewe.cur" />
+    <None Include="res\dlgprinter_icons.pdf" />
+    <None Include="res\dlg_crop_reset.pdf" />
+    <None Include="res\dlg_hf_date_pagenumber.pdf" />
+    <None Include="res\dlg_hf_layout.pdf" />
+    <None Include="res\dlg_hf_margints.pdf" />
+    <None Include="res\dlg_multi_icons.pdf" />
+    <None Include="res\dlg_multi_item_icons.pdf" />
+    <None Include="res\dlg_pd_templ.pdf" />
+    <None Include="res\dlg_selpagebar_icons.pdf" />
+    <None Include="res\dlg_wm_icons.pdf" />
+    <None Include="res\dropdown_arrow.pdf" />
+    <None Include="res\EditImgPane.pdf" />
+    <None Include="res\EditTextPane.pdf" />
+    <None Include="res\Edit_UpDownArrow.pdf" />
+    <None Include="res\filebar.pdf" />
+    <None Include="res\fileicon.pdf" />
+    <None Include="res\hand.cur" />
+    <None Include="res\HFMenu.pdf" />
+    <None Include="res\HomePageItemMenuIcons.pdf" />
+    <None Include="res\home_icons.pdf" />
+    <None Include="res\Loading_Mini.pdf" />
+    <None Include="res\LoginIcons.pdf" />
+    <None Include="res\MainTool_AnnotBar_Sel.pdf" />
+    <None Include="res\MainTool_Annots.pdf" />
+    <None Include="res\MainTool_Common.pdf" />
+    <None Include="res\MainTool_Convert.pdf" />
+    <None Include="res\MainTool_EditBar.pdf" />
+    <None Include="res\MainTool_EditBar_Sel.pdf" />
+    <None Include="res\MainTool_Pages.pdf" />
+    <None Include="res\MainTool_Protect.pdf" />
+    <None Include="res\MainTool_ReadBar.pdf" />
+    <None Include="res\MainTool_ReadBar_Sel.pdf" />
+    <None Include="res\MainTool_Tools.pdf" />
+    <None Include="res\NavBar.pdf" />
+    <None Include="res\NavPane_AnnotItemIcons.pdf" />
+    <None Include="res\NavPane_NoAttachment.pdf" />
+    <None Include="res\NavPane_NoBookmark.pdf" />
+    <None Include="res\NavPane_NoComments.pdf" />
+    <None Include="res\NavPane_NoLayer.pdf" />
+    <None Include="res\Nav_annots_toolbar.pdf" />
+    <None Include="res\Nav_attachement_toolbar.pdf" />
+    <None Include="res\Nav_outline_toolbar.pdf" />
+    <None Include="res\Nav_search_toolbar.pdf" />
+    <None Include="res\Nav_thumb_toolbar.pdf" />
+    <None Include="res\NoRecentFiles.pdf" />
+    <None Include="res\NoSignIcon.pdf" />
+    <None Include="res\OpenPDFImage.pdf" />
+    <None Include="res\PhotoBookPreview_DelBtn.pdf" />
+    <None Include="res\PhotoBook_empty.pdf" />
+    <None Include="res\PhotoBook_Plus.pdf" />
+    <None Include="res\point_link.cur" />
+    <None Include="res\PromptDlgIcons.pdf" />
+    <None Include="res\PromptIcon.pdf" />
+    <None Include="res\ProtectionOption.pdf" />
+    <None Include="res\ProtectionPane.pdf" />
+    <None Include="res\ReadBar_Bottom.pdf" />
+    <None Include="res\RestartDlgIcon.pdf" />
+    <None Include="res\SavePromptIcon.pdf" />
+    <None Include="res\SecurityPromptIcon.pdf" />
+    <None Include="res\SelTextPane.pdf" />
+    <None Include="res\sep.pdf" />
+    <None Include="res\SingContextPane.pdf" />
+    <None Include="res\Tab_Close.pdf" />
+    <None Include="res\Titlebar_icons.pdf" />
+    <None Include="res\TransDocDlg_Icons.pdf" />
+    <None Include="res\TransDoc_AiIcon.pdf" />
+    <None Include="res\TransPane_Icons.pdf" />
+    <None Include="res\TreeDropIcon.pdf" />
+    <None Include="res\UpdateDlgIcons.pdf" />
+    <None Include="res\upgrade_dlg_bg.pdf" />
+    <None Include="res\WatermarkMenu.pdf" />
+  </ItemGroup>
+  <ItemGroup>
+    
+    
+    <ResourceCompile Include="AmindPDF_$(ArkoLang).rc"
+                     Condition="'$(ArkoProduct)'!='cn' and '$(ArkoLang)'!=''" />
+    <ResourceCompile Include="AmindPDF.rc"
+                     Condition="'$(ArkoProduct)'!='cn' and '$(ArkoLang)'=='' and '$(BuildingInsideVisualStudio)'!='true' and '$(DesignTimeBuild)'!='true'" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="res\AmindPDF.ico" />
+    <Image Include="res\AmindPDFDoc.ico" />
+    <Image Include="res\icon1.ico" />
+    <Image Include="res\PDFacademy_amd.ico" />
+    <Image Include="res\PDFacademy_file.ico" />
+    <Image Include="res\prompt.ico" />
+    <Image Include="res\Toolbar.bmp" />
+    <Image Include="res\Toolbar256.bmp" />
+    <Image Include="res\userimages.bmp" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

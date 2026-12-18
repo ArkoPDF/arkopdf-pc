@@ -1,0 +1,1822 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="源文件\AuthCpp">
+      <UniqueIdentifier>{6091733C-8291-45FA-A649-D1C2ADBD06F1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\agent">
+      <UniqueIdentifier>{A1B2C3D4-1111-4E22-9F33-1234567890AB}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\agent">
+      <UniqueIdentifier>{A1B2C3D4-2222-4E33-9F44-1234567890AB}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="源文件\titlebar">
+      <UniqueIdentifier>{2bbfb4d7-a468-4255-9ef6-f4907e16b56d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\maintool">
+      <UniqueIdentifier>{a5fe76ca-f9ba-4254-a7ea-369058e66c9f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\floatwnd">
+      <UniqueIdentifier>{eb114b54-8f93-4ac5-b42a-d41369d08fe6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\PDSDK">
+      <UniqueIdentifier>{3369fb23-ef68-48fe-91ad-4ac5fcf2ac66}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\basictool">
+      <UniqueIdentifier>{66c3edd4-b94e-4826-beaa-f7ccf68b8858}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\textpage">
+      <UniqueIdentifier>{909bff3e-fb5f-48f6-b692-53451577db7d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\editcontent">
+      <UniqueIdentifier>{f26a798a-2909-464f-8b9c-b23b1948cf10}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\printer">
+      <UniqueIdentifier>{2024b021-f01f-4bba-9617-d2d1f6528fca}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\annots">
+      <UniqueIdentifier>{0679ccca-7561-42ab-9fba-f90d0a13c9ca}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\internalSDK">
+      <UniqueIdentifier>{73fcb671-5fc0-4d0c-95c5-e989da5e6ea3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\navviews">
+      <UniqueIdentifier>{cc490ed7-f7c1-4144-aaea-e58412d12ef9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\Email">
+      <UniqueIdentifier>{a8cf43ec-deaa-423d-80c8-5fc69e6ff61f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\online">
+      <UniqueIdentifier>{2d72c262-fd05-41f7-a73b-43bfb4f982fa}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\pagedesign">
+      <UniqueIdentifier>{4ccb7b03-057e-420a-8c0e-066dc8fdb95e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\sign">
+      <UniqueIdentifier>{4e28df93-e48f-4b28-b773-390e88050eba}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\updater">
+      <UniqueIdentifier>{52915a56-8390-4bee-8856-9eb09d6e8413}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\FileMgr">
+      <UniqueIdentifier>{5a994a8a-89df-4e13-b71c-c4273f4a5d2b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\home">
+      <UniqueIdentifier>{ee12be32-a923-48fa-8e0d-8a744bb922f3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\Common">
+      <UniqueIdentifier>{d9f5a406-b15b-4344-a259-0ea2a231fbe1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\SkinMgr">
+      <UniqueIdentifier>{0527a991-e94d-42f3-bcb3-59c9fc34ae21}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\widgets">
+      <UniqueIdentifier>{02eca03b-503a-48ab-a92d-34d1183b71e6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\rightpanel">
+      <UniqueIdentifier>{4708701d-74e2-469c-bd0b-81607ae9ed11}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="AmindPDF.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="framework.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="targetver.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="MainFrm.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="ChildFrm.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="AmindPDFDoc.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="AmindPDFView.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Resource.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="pch.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="titlebar\mainfrm_titlebtns.h">
+      <Filter>源文件\titlebar</Filter>
+    </ClInclude>
+    <ClInclude Include="titlebar\mainfrm_titletabbar.h">
+      <Filter>源文件\titlebar</Filter>
+    </ClInclude>
+    <ClInclude Include="toolpane\maintoolpane.h">
+      <Filter>源文件\maintool</Filter>
+    </ClInclude>
+    <ClInclude Include="toolpane\maintoolpane_btns.h">
+      <Filter>源文件\maintool</Filter>
+    </ClInclude>
+    <ClInclude Include="floatwnd\EditFastToolPane.h">
+      <Filter>源文件\floatwnd</Filter>
+    </ClInclude>
+    <ClInclude Include="PDSDK\include\ipdf_android.h">
+      <Filter>头文件\PDSDK</Filter>
+    </ClInclude>
+    <ClInclude Include="PDSDK\include\ipdf_annots.h">
+      <Filter>头文件\PDSDK</Filter>
+    </ClInclude>
+    <ClInclude Include="PDSDK\include\ipdf_base.h">
+      <Filter>头文件\PDSDK</Filter>
+    </ClInclude>
+    <ClInclude Include="PDSDK\include\ipdf_bookmark.h">
+      <Filter>头文件\PDSDK</Filter>
+    </ClInclude>
+    <ClInclude Include="PDSDK\include\ipdf_document.h">
+      <Filter>头文件\PDSDK</Filter>
+    </ClInclude>
+    <ClInclude Include="PDSDK\include\ipdf_page.h">
+      <Filter>头文件\PDSDK</Filter>
+    </ClInclude>
+    <ClInclude Include="PDSDK\include\ipdf_pageobject.h">
+      <Filter>头文件\PDSDK</Filter>
+    </ClInclude>
+    <ClInclude Include="PDSDK\include\ipdf_pageprocess.h">
+      <Filter>头文件\PDSDK</Filter>
+    </ClInclude>
+    <ClInclude Include="PDSDK\include\ipdf_pagetext.h">
+      <Filter>头文件\PDSDK</Filter>
+    </ClInclude>
+    <ClInclude Include="PDSDK\include\ipdf_paragraph.h">
+      <Filter>头文件\PDSDK</Filter>
+    </ClInclude>
+    <ClInclude Include="PDSDK\include\ipdf_render.h">
+      <Filter>头文件\PDSDK</Filter>
+    </ClInclude>
+    <ClInclude Include="Amd_PageViewImpl.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Tool_Hand.h">
+      <Filter>源文件\basictool</Filter>
+    </ClInclude>
+    <ClInclude Include="textpage\module_textpage.h">
+      <Filter>源文件\textpage</Filter>
+    </ClInclude>
+    <ClInclude Include="textpage\tool_seltext.h">
+      <Filter>源文件\textpage</Filter>
+    </ClInclude>
+    <ClInclude Include="editcontent\module_editconten.h">
+      <Filter>源文件\editcontent</Filter>
+    </ClInclude>
+    <ClInclude Include="editcontent\tool_editimage.h">
+      <Filter>源文件\editcontent</Filter>
+    </ClInclude>
+    <ClInclude Include="editcontent\tool_editobj.h">
+      <Filter>源文件\editcontent</Filter>
+    </ClInclude>
+    <ClInclude Include="editcontent\tool_editpara.h">
+      <Filter>源文件\editcontent</Filter>
+    </ClInclude>
+    <ClInclude Include="Amd_Caret.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Amd_FontMapper.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="floatwnd\CMyComboBox.h">
+      <Filter>源文件\floatwnd</Filter>
+    </ClInclude>
+    <ClInclude Include="Printer\baseprinter.h">
+      <Filter>源文件\printer</Filter>
+    </ClInclude>
+    <ClInclude Include="Printer\dlgbooklet.h">
+      <Filter>源文件\printer</Filter>
+    </ClInclude>
+    <ClInclude Include="Printer\dlgmultiple.h">
+      <Filter>源文件\printer</Filter>
+    </ClInclude>
+    <ClInclude Include="Printer\dlgpassword.h">
+      <Filter>源文件\printer</Filter>
+    </ClInclude>
+    <ClInclude Include="Printer\dlgprinter.h">
+      <Filter>源文件\printer</Filter>
+    </ClInclude>
+    <ClInclude Include="Printer\dlgscale.h">
+      <Filter>源文件\printer</Filter>
+    </ClInclude>
+    <ClInclude Include="Printer\dlgtilelarge.h">
+      <Filter>源文件\printer</Filter>
+    </ClInclude>
+    <ClInclude Include="Printer\listbox.h">
+      <Filter>源文件\printer</Filter>
+    </ClInclude>
+    <ClInclude Include="Printer\pdfprint.h">
+      <Filter>源文件\printer</Filter>
+    </ClInclude>
+    <ClInclude Include="Printer\printmgrex.h">
+      <Filter>源文件\printer</Filter>
+    </ClInclude>
+    <ClInclude Include="Printer\process.h">
+      <Filter>源文件\printer</Filter>
+    </ClInclude>
+    <ClInclude Include="Printer\prt_define.h">
+      <Filter>源文件\printer</Filter>
+    </ClInclude>
+    <ClInclude Include="Printer\prt_sliderctrl.h">
+      <Filter>源文件\printer</Filter>
+    </ClInclude>
+    <ClInclude Include="Printer\prt_static.h">
+      <Filter>源文件\printer</Filter>
+    </ClInclude>
+    <ClInclude Include="Printer\prt_uiwiget.h">
+      <Filter>源文件\printer</Filter>
+    </ClInclude>
+    <ClInclude Include="Printer\ptpreview.h">
+      <Filter>源文件\printer</Filter>
+    </ClInclude>
+    <ClInclude Include="Printer\ptprocess.h">
+      <Filter>源文件\printer</Filter>
+    </ClInclude>
+    <ClInclude Include="Printer\quietprinter.h">
+      <Filter>源文件\printer</Filter>
+    </ClInclude>
+    <ClInclude Include="Amd_PrintProvider.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Amd_Language.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Amd_Register.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Amd_Define.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="annots\tool_eraser.h">
+      <Filter>源文件\annots</Filter>
+    </ClInclude>
+    <ClInclude Include="annots\tool_ink.h">
+      <Filter>源文件\annots</Filter>
+    </ClInclude>
+    <ClInclude Include="annots\module_annots.h">
+      <Filter>源文件\annots</Filter>
+    </ClInclude>
+    <ClInclude Include="internalSDK\iAmdEdt_App.h">
+      <Filter>头文件\internalSDK</Filter>
+    </ClInclude>
+    <ClInclude Include="internalSDK\iAmdEdt_Document.h">
+      <Filter>头文件\internalSDK</Filter>
+    </ClInclude>
+    <ClInclude Include="internalSDK\iAmdEdt_Events.h">
+      <Filter>头文件\internalSDK</Filter>
+    </ClInclude>
+    <ClInclude Include="internalSDK\iAmdEdt_FontMapper.h">
+      <Filter>头文件\internalSDK</Filter>
+    </ClInclude>
+    <ClInclude Include="internalSDK\iAmdEdt_Module.h">
+      <Filter>头文件\internalSDK</Filter>
+    </ClInclude>
+    <ClInclude Include="internalSDK\iAmdEdt_Names.h">
+      <Filter>头文件\internalSDK</Filter>
+    </ClInclude>
+    <ClInclude Include="internalSDK\iAmdEdt_PageView.h">
+      <Filter>头文件\internalSDK</Filter>
+    </ClInclude>
+    <ClInclude Include="internalSDK\iAmdEdt_Printer.h">
+      <Filter>头文件\internalSDK</Filter>
+    </ClInclude>
+    <ClInclude Include="internalSDK\iAmdEdt_Tool.h">
+      <Filter>头文件\internalSDK</Filter>
+    </ClInclude>
+    <ClInclude Include="internalSDK\iAmdEdt_Handlers.h">
+      <Filter>头文件\internalSDK</Filter>
+    </ClInclude>
+    <ClInclude Include="annots\handler_ink.h">
+      <Filter>源文件\annots</Filter>
+    </ClInclude>
+    <ClInclude Include="annots\handler_sticknote.h">
+      <Filter>源文件\annots</Filter>
+    </ClInclude>
+    <ClInclude Include="annots\tool_sticknote.h">
+      <Filter>源文件\annots</Filter>
+    </ClInclude>
+    <ClInclude Include="annots\handler_line.h">
+      <Filter>源文件\annots</Filter>
+    </ClInclude>
+    <ClInclude Include="annots\tool_line.h">
+      <Filter>源文件\annots</Filter>
+    </ClInclude>
+    <ClInclude Include="annots\handler_ellipse.h">
+      <Filter>源文件\annots</Filter>
+    </ClInclude>
+    <ClInclude Include="annots\handler_polygon.h">
+      <Filter>源文件\annots</Filter>
+    </ClInclude>
+    <ClInclude Include="annots\handler_rectangle.h">
+      <Filter>源文件\annots</Filter>
+    </ClInclude>
+    <ClInclude Include="annots\tool_ellipse.h">
+      <Filter>源文件\annots</Filter>
+    </ClInclude>
+    <ClInclude Include="annots\tool_polygon.h">
+      <Filter>源文件\annots</Filter>
+    </ClInclude>
+    <ClInclude Include="annots\tool_polyline.h">
+      <Filter>源文件\annots</Filter>
+    </ClInclude>
+    <ClInclude Include="annots\tool_rectangle.h">
+      <Filter>源文件\annots</Filter>
+    </ClInclude>
+    <ClInclude Include="redact\redact_engine.h">
+      <Filter>源文件\annots</Filter>
+    </ClInclude>
+    <ClInclude Include="redact\redact_pane.h">
+      <Filter>源文件\annots</Filter>
+    </ClInclude>
+    <ClInclude Include="redact\redact_tool.h">
+      <Filter>源文件\annots</Filter>
+    </ClInclude>
+    <ClInclude Include="annots\handler_polyline.h">
+      <Filter>源文件\annots</Filter>
+    </ClInclude>
+    <ClInclude Include="annots\handler_comments.h">
+      <Filter>源文件\annots</Filter>
+    </ClInclude>
+    <ClInclude Include="annots\tool_comments.h">
+      <Filter>源文件\annots</Filter>
+    </ClInclude>
+    <ClInclude Include="annots\popup_wnd.h">
+      <Filter>源文件\annots</Filter>
+    </ClInclude>
+    <ClInclude Include="pdfnavpanel.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="pdfview.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="rightpanel.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="showview.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="navviews\annotlistview.h">
+      <Filter>源文件\navviews</Filter>
+    </ClInclude>
+    <ClInclude Include="navviews\bookmarkview.h">
+      <Filter>源文件\navviews</Filter>
+    </ClInclude>
+    <ClInclude Include="navviews\catalogview.h">
+      <Filter>源文件\navviews</Filter>
+    </ClInclude>
+    <ClInclude Include="navviews\pagethumbview.h">
+      <Filter>源文件\navviews</Filter>
+    </ClInclude>
+    <ClInclude Include="homepage.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="AmdEdt_ProgresseCtrl.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Email\Amd_emailerros.h">
+      <Filter>源文件\Email</Filter>
+    </ClInclude>
+    <ClInclude Include="Email\Amd_emailsender.h">
+      <Filter>源文件\Email</Filter>
+    </ClInclude>
+    <ClInclude Include="Email\Amd_emailsettings.h">
+      <Filter>源文件\Email</Filter>
+    </ClInclude>
+    <ClInclude Include="Email\Amd_emailutil.h">
+      <Filter>源文件\Email</Filter>
+    </ClInclude>
+    <ClInclude Include="Email\Amd_mapiemailsender.h">
+      <Filter>源文件\Email</Filter>
+    </ClInclude>
+    <ClInclude Include="Email\Amd_sendmail.h">
+      <Filter>源文件\Email</Filter>
+    </ClInclude>
+    <ClInclude Include="Email\MapiStubLibrary\StubUtils.h">
+      <Filter>源文件\Email</Filter>
+    </ClInclude>
+    <ClInclude Include="editcontent\pageobj_handler.h">
+      <Filter>源文件\editcontent</Filter>
+    </ClInclude>
+    <ClInclude Include="online\online.h">
+      <Filter>源文件\online</Filter>
+    </ClInclude>
+    <ClInclude Include="AmdEdtAccountDlg.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="AmdEdtLoginDlg.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="AmdEdt_NeedLogoutDlg.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="AmdEdt_OCRProgressDlg.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SelectLanDlg.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SelectFolderDlg.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="PDF2ImgDlg.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="PasswordProtectionDlg.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="PasswordSaveHintDlg.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="watermarksettinDlg.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="PagerangeDlg.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="WatrermarkApperanceDlg.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SaveArtSettingDlg.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="WatermarkPositionDlg.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="WatermarkExistDlg.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="PPO_InsertFilesDlg.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="PPO_InsertBlankPagesDlg.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="PPO_ExtractPageRangeDlg.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="PPO_ReplacePagesDlg.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Properties_DocInfoDlg.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Properties_DocumentPropertiesDlg.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Properties_DocSecurityDlg.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="AboutDlg.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="AuthCpp\CTokenStore.h">
+      <Filter>源文件\AuthCpp</Filter>
+    </ClInclude>
+    <ClInclude Include="Utilities.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Output_CreatePDFOutPutDlg.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SplitPDFDlg.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="AmdEdt_Widgets.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SplitOutputDlg.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="annots\handler_baseannot.h">
+      <Filter>源文件\annots</Filter>
+    </ClInclude>
+    <ClInclude Include="Amd_UndoImpl.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="annots\annot_undo.h">
+      <Filter>源文件\annots</Filter>
+    </ClInclude>
+    <ClInclude Include="PPO_Undo.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="editcontent\editcontent_undo.h">
+      <Filter>源文件\editcontent</Filter>
+    </ClInclude>
+    <ClInclude Include="QueryPaymentDlg.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="QueryPaymentFailDlg.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="AmdEdt_SetDefaultViewer.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="RestartDlg.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="pagedesign\pagecrop_dlg.h">
+      <Filter>源文件\pagedesign</Filter>
+    </ClInclude>
+    <ClInclude Include="pagedesign\pagecrop_preview.h">
+      <Filter>源文件\pagedesign</Filter>
+    </ClInclude>
+    <ClInclude Include="pagedesign\pd_bg_dlg.h">
+      <Filter>源文件\pagedesign</Filter>
+    </ClInclude>
+    <ClInclude Include="pagedesign\pd_bg_preview.h">
+      <Filter>源文件\pagedesign</Filter>
+    </ClInclude>
+    <ClInclude Include="pagedesign\hf_dlg.h">
+      <Filter>源文件\pagedesign</Filter>
+    </ClInclude>
+    <ClInclude Include="pagedesign\hf_previerw.h">
+      <Filter>源文件\pagedesign</Filter>
+    </ClInclude>
+    <ClInclude Include="pagedesign\pagenumber_date_setting_dlg.h">
+      <Filter>源文件\pagedesign</Filter>
+    </ClInclude>
+    <ClInclude Include="pagedesign\bates_dlg.h">
+      <Filter>源文件\pagedesign</Filter>
+    </ClInclude>
+    <ClInclude Include="pagedesign\bates_preview.h">
+      <Filter>源文件\pagedesign</Filter>
+    </ClInclude>
+    <ClInclude Include="sign\sign_place_draw.h">
+      <Filter>源文件\sign</Filter>
+    </ClInclude>
+    <ClInclude Include="sign\sign_place_img.h">
+      <Filter>源文件\sign</Filter>
+    </ClInclude>
+    <ClInclude Include="sign\sign_place_input.h">
+      <Filter>源文件\sign</Filter>
+    </ClInclude>
+    <ClInclude Include="sign\sign_place_dlg.h">
+      <Filter>源文件\sign</Filter>
+    </ClInclude>
+    <ClInclude Include="PDSDK\include\ipdf_sign.h">
+      <Filter>头文件\PDSDK</Filter>
+    </ClInclude>
+    <ClInclude Include="sign\sign_place_tool.h">
+      <Filter>源文件\sign</Filter>
+    </ClInclude>
+    <ClInclude Include="sign_digital\sign_crypto.h">
+      <Filter>源文件\sign</Filter>
+    </ClInclude>
+    <ClInclude Include="sign_digital\sign_dialogs.h">
+      <Filter>源文件\sign</Filter>
+    </ClInclude>
+    <ClInclude Include="sign_digital\sign_panel.h">
+      <Filter>源文件\sign</Filter>
+    </ClInclude>
+    <ClInclude Include="sign_digital\sign_view.h">
+      <Filter>源文件\sign</Filter>
+    </ClInclude>
+    <ClInclude Include="sign_digital\sign_menu.h">
+      <Filter>源文件\sign</Filter>
+    </ClInclude>
+    <ClInclude Include="sign_digital\sign_tool.h">
+      <Filter>源文件\sign</Filter>
+    </ClInclude>
+    <ClInclude Include="sign_digital\sign_annot_handler.h">
+      <Filter>源文件\sign</Filter>
+    </ClInclude>
+    <ClInclude Include="sign_digital\sign_icons.h">
+      <Filter>源文件\sign</Filter>
+    </ClInclude>
+    <ClInclude Include="sign\module_sign.h">
+      <Filter>源文件\sign</Filter>
+    </ClInclude>
+    <ClInclude Include="BlankPageSettingDlg.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="WXLogingDlg.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Updater\AmdEdt_Updater.h">
+      <Filter>源文件\updater</Filter>
+    </ClInclude>
+    <ClInclude Include="floatwnd\SelTextPane.h">
+      <Filter>源文件\floatwnd</Filter>
+    </ClInclude>
+    <ClInclude Include="floatwnd\TranslatePane.h">
+      <Filter>源文件\floatwnd</Filter>
+    </ClInclude>
+    <ClInclude Include="Translator.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="TransPromptDlg.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="annots\handler_link.h">
+      <Filter>源文件\annots</Filter>
+    </ClInclude>
+    <ClInclude Include="annots\tool_link.h">
+      <Filter>源文件\annots</Filter>
+    </ClInclude>
+    <ClInclude Include="annots\dlg_linksetting.h">
+      <Filter>源文件\annots</Filter>
+    </ClInclude>
+    <ClInclude Include="annots\dlg_trust.h">
+      <Filter>源文件\annots</Filter>
+    </ClInclude>
+    <ClInclude Include="toolpane\floattoolbar.h">
+      <Filter>源文件\maintool</Filter>
+    </ClInclude>
+    <ClInclude Include="navviews\layerview.h">
+      <Filter>源文件\navviews</Filter>
+    </ClInclude>
+    <ClInclude Include="toolpane\filelistBtn.h">
+      <Filter>源文件\maintool</Filter>
+    </ClInclude>
+    <ClInclude Include="toolpane\filelistWnd.h">
+      <Filter>源文件\maintool</Filter>
+    </ClInclude>
+    <ClInclude Include="RenameDlg.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="FileMgr\FileDateMgr.h">
+      <Filter>源文件\FileMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="home\CloudFileWnd.h">
+      <Filter>源文件\home</Filter>
+    </ClInclude>
+    <ClInclude Include="home\FileMgrWnd.h">
+      <Filter>源文件\home</Filter>
+    </ClInclude>
+    <ClInclude Include="home\StarFileWnd.h">
+      <Filter>源文件\home</Filter>
+    </ClInclude>
+    <ClInclude Include="VeriyCodeDlg.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="NewClassicDlg.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="floatwnd\annot_panes.h">
+      <Filter>源文件\floatwnd</Filter>
+    </ClInclude>
+    <ClInclude Include="floatwnd\floatpanebase.h">
+      <Filter>源文件\floatwnd</Filter>
+    </ClInclude>
+    <ClInclude Include="floatwnd\SignPane.h">
+      <Filter>源文件\floatwnd</Filter>
+    </ClInclude>
+    <ClInclude Include="floatwnd\EditTextPane.h">
+      <Filter>源文件\floatwnd</Filter>
+    </ClInclude>
+    <ClInclude Include="floatwnd\EditImgPane.h">
+      <Filter>源文件\floatwnd</Filter>
+    </ClInclude>
+    <ClInclude Include="dlg_widgets.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="floatwnd\SecurityPane.h">
+      <Filter>源文件\floatwnd</Filter>
+    </ClInclude>
+    <ClInclude Include="MultipleDlg.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="navviews\attachmentview.h">
+      <Filter>源文件\navviews</Filter>
+    </ClInclude>
+    <ClInclude Include="navviews\searchview.h">
+      <Filter>源文件\navviews</Filter>
+    </ClInclude>
+    <ClInclude Include="PDSDK\include\ipdf_attatchment.h">
+      <Filter>头文件\PDSDK</Filter>
+    </ClInclude>
+    <ClInclude Include="Common\DateTime.h">
+      <Filter>源文件\Common</Filter>
+    </ClInclude>
+    <ClInclude Include="navviews\AddDescDlg.h">
+      <Filter>源文件\navviews</Filter>
+    </ClInclude>
+    <ClInclude Include="navviews\advschdlgs.h">
+      <Filter>源文件\navviews</Filter>
+    </ClInclude>
+    <ClInclude Include="dlgWelcome.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="ui_style.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="home\dlgCloudFileChanged.h">
+      <Filter>源文件\home</Filter>
+    </ClInclude>
+    <ClInclude Include="home\CloudFileList.h">
+      <Filter>源文件\home</Filter>
+    </ClInclude>
+    <ClInclude Include="FindTextDlg.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Updater\dlgAlphaTestExpried.h">
+      <Filter>源文件\updater</Filter>
+    </ClInclude>
+    <ClInclude Include="dlg_crossreading.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="dlg_waitbuy.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="dlgs_prompt.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="dlg_pdfagent.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="agent\dlg_agent_plan.h">
+      <Filter>头文件\agent</Filter>
+    </ClInclude>
+    <ClInclude Include="agent\dlg_agent_rename.h">
+      <Filter>头文件\agent</Filter>
+    </ClInclude>
+    <ClInclude Include="agent\agent_doc_store.h">
+      <Filter>头文件\agent</Filter>
+    </ClInclude>
+    <ClInclude Include="agent\agent_path.h">
+      <Filter>头文件\agent</Filter>
+    </ClInclude>
+    <ClInclude Include="agent\agent_pdf_util.h">
+      <Filter>头文件\agent</Filter>
+    </ClInclude>
+    <ClInclude Include="agent\agent_plan.h">
+      <Filter>头文件\agent</Filter>
+    </ClInclude>
+    <ClInclude Include="agent\agent_rename.h">
+      <Filter>头文件\agent</Filter>
+    </ClInclude>
+    <ClInclude Include="agent\agent_runner.h">
+      <Filter>头文件\agent</Filter>
+    </ClInclude>
+    <ClInclude Include="agent\agent_service.h">
+      <Filter>头文件\agent</Filter>
+    </ClInclude>
+    <ClInclude Include="agent\agent_text.h">
+      <Filter>头文件\agent</Filter>
+    </ClInclude>
+    <ClInclude Include="agent\agent_tool.h">
+      <Filter>头文件\agent</Filter>
+    </ClInclude>
+    <ClInclude Include="agent_ai.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SkinMgr\SkinMgr.h">
+      <Filter>源文件\SkinMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="widgets\scrollbar.h">
+      <Filter>源文件\widgets</Filter>
+    </ClInclude>
+    <ClInclude Include="toolpane\maintoolbar.h">
+      <Filter>源文件\maintool</Filter>
+    </ClInclude>
+    <ClInclude Include="widgets\menu.h">
+      <Filter>源文件\widgets</Filter>
+    </ClInclude>
+    <ClInclude Include="widgets\editctrl.h">
+      <Filter>源文件\widgets</Filter>
+    </ClInclude>
+    <ClInclude Include="MultipleDlgList.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="widgets\treectrl.h">
+      <Filter>源文件\widgets</Filter>
+    </ClInclude>
+    <ClInclude Include="rightpanel\colorpanel.h">
+      <Filter>源文件\rightpanel</Filter>
+    </ClInclude>
+    <ClInclude Include="rightpanel\AmdEdt_FindResultView.h">
+      <Filter>源文件\rightpanel</Filter>
+    </ClInclude>
+    <ClInclude Include="rightpanel\AmdEdt_TranslateView.h">
+      <Filter>源文件\rightpanel</Filter>
+    </ClInclude>
+    <ClInclude Include="rightpanel\rightpanelbtns.h">
+      <Filter>源文件\rightpanel</Filter>
+    </ClInclude>
+    <ClInclude Include="dlg_transmode.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="PhotoBookView.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="widgets\roundtipwnd.h">
+      <Filter>源文件\widgets</Filter>
+    </ClInclude>
+    <ClInclude Include="AuthCpp\CUiConfigCache.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="AuthCpp\CUiConfigState.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="homepage_layout.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="homepage_item.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="MarkdownWnd\ImageCache.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="MarkdownWnd\MarkdownParser.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="MarkdownWnd\MarkdownWnd.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="rightpanel\AiMindMapCanvas.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="rightpanel\AmdEdt_AiChatView.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Printer\batchprint.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Plugin\plugin_ids.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Plugin\plugin_loader.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Plugin\plugin_registry.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Plugin\plugin_widgets.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Plugin\plugin_draw.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="internalSDK\iAmdEdt_DlgWidgets.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Plugin\plugin_ui.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="internalSDK\iAmdEdt_Panel.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="internalSDK\iAmdEdt_UiEntry.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="..\pluginsdk\amdplugin.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="AmindPDF.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="MainFrm.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="ChildFrm.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="AmindPDFDoc.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="AmindPDFView.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="pch.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="titlebar\mainfrm_titlebar.cpp">
+      <Filter>源文件\titlebar</Filter>
+    </ClCompile>
+    <ClCompile Include="titlebar\mainfrm_titlebtns.cpp">
+      <Filter>源文件\titlebar</Filter>
+    </ClCompile>
+    <ClCompile Include="titlebar\mainfrm_titletabbar.cpp">
+      <Filter>源文件\titlebar</Filter>
+    </ClCompile>
+    <ClCompile Include="toolpane\maintoolpane.cpp">
+      <Filter>源文件\maintool</Filter>
+    </ClCompile>
+    <ClCompile Include="toolpane\maintoolpane_btns.cpp">
+      <Filter>源文件\maintool</Filter>
+    </ClCompile>
+    <ClCompile Include="floatwnd\EditFastToolPane.cpp">
+      <Filter>源文件\floatwnd</Filter>
+    </ClCompile>
+    <ClCompile Include="Amd_AppImpl.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Amd_DocImpl.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Amd_PageViewImpl.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Amd_RenderEvents.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Tool_Hand.cpp">
+      <Filter>源文件\basictool</Filter>
+    </ClCompile>
+    <ClCompile Include="textpage\module_textpage.cpp">
+      <Filter>源文件\textpage</Filter>
+    </ClCompile>
+    <ClCompile Include="textpage\tool_seltext.cpp">
+      <Filter>源文件\textpage</Filter>
+    </ClCompile>
+    <ClCompile Include="editcontent\module_editconten.cpp">
+      <Filter>源文件\editcontent</Filter>
+    </ClCompile>
+    <ClCompile Include="editcontent\tool_editimage.cpp">
+      <Filter>源文件\editcontent</Filter>
+    </ClCompile>
+    <ClCompile Include="editcontent\tool_editobj.cpp">
+      <Filter>源文件\editcontent</Filter>
+    </ClCompile>
+    <ClCompile Include="editcontent\tool_editpara.cpp">
+      <Filter>源文件\editcontent</Filter>
+    </ClCompile>
+    <ClCompile Include="Amd_Caret.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Amd_FontMapper.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="floatwnd\CMyComboBox.cpp">
+      <Filter>源文件\floatwnd</Filter>
+    </ClCompile>
+    <ClCompile Include="Printer\baseprinter.cpp">
+      <Filter>源文件\printer</Filter>
+    </ClCompile>
+    <ClCompile Include="Printer\dlgbooklet.cpp">
+      <Filter>源文件\printer</Filter>
+    </ClCompile>
+    <ClCompile Include="Printer\dlgmultiple.cpp">
+      <Filter>源文件\printer</Filter>
+    </ClCompile>
+    <ClCompile Include="Printer\dlgpassword.cpp">
+      <Filter>源文件\printer</Filter>
+    </ClCompile>
+    <ClCompile Include="Printer\dlgprinter.cpp">
+      <Filter>源文件\printer</Filter>
+    </ClCompile>
+    <ClCompile Include="Printer\dlgscale.cpp">
+      <Filter>源文件\printer</Filter>
+    </ClCompile>
+    <ClCompile Include="Printer\dlgtilelarge.cpp">
+      <Filter>源文件\printer</Filter>
+    </ClCompile>
+    <ClCompile Include="Printer\pagelayout.cpp">
+      <Filter>源文件\printer</Filter>
+    </ClCompile>
+    <ClCompile Include="Printer\pdfprint.cpp">
+      <Filter>源文件\printer</Filter>
+    </ClCompile>
+    <ClCompile Include="Printer\printerprogressctrl.cpp">
+      <Filter>源文件\printer</Filter>
+    </ClCompile>
+    <ClCompile Include="Printer\printmgrex.cpp">
+      <Filter>源文件\printer</Filter>
+    </ClCompile>
+    <ClCompile Include="Printer\process.cpp">
+      <Filter>源文件\printer</Filter>
+    </ClCompile>
+    <ClCompile Include="Printer\prt_define.cpp">
+      <Filter>源文件\printer</Filter>
+    </ClCompile>
+    <ClCompile Include="Printer\prt_listbox.cpp">
+      <Filter>源文件\printer</Filter>
+    </ClCompile>
+    <ClCompile Include="Printer\prt_sliderctrl.cpp">
+      <Filter>源文件\printer</Filter>
+    </ClCompile>
+    <ClCompile Include="Printer\prt_static.cpp">
+      <Filter>源文件\printer</Filter>
+    </ClCompile>
+    <ClCompile Include="Printer\prt_uiwiget.cpp">
+      <Filter>源文件\printer</Filter>
+    </ClCompile>
+    <ClCompile Include="Printer\ptpreview.cpp">
+      <Filter>源文件\printer</Filter>
+    </ClCompile>
+    <ClCompile Include="Printer\ptprocess.cpp">
+      <Filter>源文件\printer</Filter>
+    </ClCompile>
+    <ClCompile Include="Printer\quietprinter.cpp">
+      <Filter>源文件\printer</Filter>
+    </ClCompile>
+    <ClCompile Include="Printer\readerpause.cpp">
+      <Filter>源文件\printer</Filter>
+    </ClCompile>
+    <ClCompile Include="Printer\rendercontext.cpp">
+      <Filter>源文件\printer</Filter>
+    </ClCompile>
+    <ClCompile Include="Amd_PrintProvider.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Amd_Language.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Amd_Register.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="annots\tool_eraser.cpp">
+      <Filter>源文件\annots</Filter>
+    </ClCompile>
+    <ClCompile Include="annots\tool_ink.cpp">
+      <Filter>源文件\annots</Filter>
+    </ClCompile>
+    <ClCompile Include="annots\module_annots.cpp">
+      <Filter>源文件\annots</Filter>
+    </ClCompile>
+    <ClCompile Include="annots\handler_ink.cpp">
+      <Filter>源文件\annots</Filter>
+    </ClCompile>
+    <ClCompile Include="AmdEdt_MousePtMgr.cpp">
+      <Filter>源文件\basictool</Filter>
+    </ClCompile>
+    <ClCompile Include="annots\handler_sticknot.cpp">
+      <Filter>源文件\annots</Filter>
+    </ClCompile>
+    <ClCompile Include="annots\tool_sticknote.cpp">
+      <Filter>源文件\annots</Filter>
+    </ClCompile>
+    <ClCompile Include="annots\handler_line.cpp">
+      <Filter>源文件\annots</Filter>
+    </ClCompile>
+    <ClCompile Include="annots\tool_line.cpp">
+      <Filter>源文件\annots</Filter>
+    </ClCompile>
+    <ClCompile Include="annots\handler_polygon.cpp">
+      <Filter>源文件\annots</Filter>
+    </ClCompile>
+    <ClCompile Include="annots\handler_polyline.cpp">
+      <Filter>源文件\annots</Filter>
+    </ClCompile>
+    <ClCompile Include="annots\handler_rectangle.cpp">
+      <Filter>源文件\annots</Filter>
+    </ClCompile>
+    <ClCompile Include="annots\tool_ellipse.cpp">
+      <Filter>源文件\annots</Filter>
+    </ClCompile>
+    <ClCompile Include="annots\tool_polygon.cpp">
+      <Filter>源文件\annots</Filter>
+    </ClCompile>
+    <ClCompile Include="annots\tool_polyline.cpp">
+      <Filter>源文件\annots</Filter>
+    </ClCompile>
+    <ClCompile Include="annots\tool_rectangle.cpp">
+      <Filter>源文件\annots</Filter>
+    </ClCompile>
+    <ClCompile Include="redact\redact_engine.cpp">
+      <Filter>源文件\annots</Filter>
+    </ClCompile>
+    <ClCompile Include="redact\redact_pane.cpp">
+      <Filter>源文件\annots</Filter>
+    </ClCompile>
+    <ClCompile Include="redact\redact_tool.cpp">
+      <Filter>源文件\annots</Filter>
+    </ClCompile>
+    <ClCompile Include="annots\handler_ellipse.cpp">
+      <Filter>源文件\annots</Filter>
+    </ClCompile>
+    <ClCompile Include="annots\handler_comments.cpp">
+      <Filter>源文件\annots</Filter>
+    </ClCompile>
+    <ClCompile Include="annots\tool_comments.cpp">
+      <Filter>源文件\annots</Filter>
+    </ClCompile>
+    <ClCompile Include="annots\popup_wnd.cpp">
+      <Filter>源文件\annots</Filter>
+    </ClCompile>
+    <ClCompile Include="pdfnavpanel.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="pdfview.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="rightpanel.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="showview.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="navviews\annotlistview.cpp">
+      <Filter>源文件\navviews</Filter>
+    </ClCompile>
+    <ClCompile Include="navviews\bookmarkview.cpp">
+      <Filter>源文件\navviews</Filter>
+    </ClCompile>
+    <ClCompile Include="navviews\catalogview.cpp">
+      <Filter>源文件\navviews</Filter>
+    </ClCompile>
+    <ClCompile Include="navviews\pagethumbview.cpp">
+      <Filter>源文件\navviews</Filter>
+    </ClCompile>
+    <ClCompile Include="homepage.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="AmdEdt_ProgresseCtrl.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Email\Amd_emailsender.cpp">
+      <Filter>源文件\Email</Filter>
+    </ClCompile>
+    <ClCompile Include="Email\Amd_emailsettings.cpp">
+      <Filter>源文件\Email</Filter>
+    </ClCompile>
+    <ClCompile Include="Email\Amd_emailutil.cpp">
+      <Filter>源文件\Email</Filter>
+    </ClCompile>
+    <ClCompile Include="Email\Amd_mapiemailsender.cpp">
+      <Filter>源文件\Email</Filter>
+    </ClCompile>
+    <ClCompile Include="Email\Amd_sendmail.cpp">
+      <Filter>源文件\Email</Filter>
+    </ClCompile>
+    <ClCompile Include="Email\MapiStubLibrary\MapiStubLibrary.cpp">
+      <Filter>源文件\Email</Filter>
+    </ClCompile>
+    <ClCompile Include="Email\MapiStubLibrary\StubUtils.cpp">
+      <Filter>源文件\Email</Filter>
+    </ClCompile>
+    <ClCompile Include="editcontent\pageobj_handler.cpp">
+      <Filter>源文件\editcontent</Filter>
+    </ClCompile>
+    <ClCompile Include="AmdEdtAccountDlg.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="AmdEdtLoginDlg.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="AmdEdt_NeedLogoutDlg.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="AmdEdt_OCRProgressDlg.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SelectLanDlg.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SelectFolderDlg.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="PDF2ImgDlg.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="PasswordProtectionDlg.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="PasswordSaveHintDlg.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="watermarksettinDlg.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="PagerangeDlg.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="WatrermarkApperanceDlg.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SaveArtSettingDlg.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="WatermarkPositionDlg.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="WatermarkExistDlg.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="PPO_InsertFilesDlg.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="PPO_InsertBlankPagesDlg.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="PPO_ExtractPageRangeDlg.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="PPO_ReplacePagesDlg.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Properties_DocInfoDlg.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Properties_DocumentPropertiesDlg.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Properties_DocSecurityDlg.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="AboutDlg.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="AuthCpp\CTokenStore.cpp">
+      <Filter>源文件\AuthCpp</Filter>
+    </ClCompile>
+    <ClCompile Include="ExternalModule\json\jsoncpp.cpp">
+      <Filter>源文件\AuthCpp</Filter>
+    </ClCompile>
+    <ClCompile Include="Utilities.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Output_CreatePDFOutPutDlg.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SplitPDFDlg.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="AmdEdt_Widgets.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SplitOutputDlg.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="annots\handler_baseannot.cpp">
+      <Filter>源文件\annots</Filter>
+    </ClCompile>
+    <ClCompile Include="Amd_UndoImpl.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="annots\annot_undo.cpp">
+      <Filter>源文件\annots</Filter>
+    </ClCompile>
+    <ClCompile Include="PPO_Undo.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="editcontent\editcontent_undo.cpp">
+      <Filter>源文件\editcontent</Filter>
+    </ClCompile>
+    <ClCompile Include="QueryPaymentDlg.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="QueryPaymentFailDlg.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="AmdEdt_SetDefaultViewer.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="RestartDlg.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="pagedesign\pagecrop_dlg.cpp">
+      <Filter>源文件\pagedesign</Filter>
+    </ClCompile>
+    <ClCompile Include="pagedesign\pagecrop_preview.cpp">
+      <Filter>源文件\pagedesign</Filter>
+    </ClCompile>
+    <ClCompile Include="pagedesign\pd_bg_dlg.cpp">
+      <Filter>源文件\pagedesign</Filter>
+    </ClCompile>
+    <ClCompile Include="pagedesign\pd_bg_preview.cpp">
+      <Filter>源文件\pagedesign</Filter>
+    </ClCompile>
+    <ClCompile Include="pagedesign\hf_dlg.cpp">
+      <Filter>源文件\pagedesign</Filter>
+    </ClCompile>
+    <ClCompile Include="pagedesign\hf_previerw.cpp">
+      <Filter>源文件\pagedesign</Filter>
+    </ClCompile>
+    <ClCompile Include="pagedesign\pagenumber_date_setting_dlg.cpp">
+      <Filter>源文件\pagedesign</Filter>
+    </ClCompile>
+    <ClCompile Include="pagedesign\bates_dlg.cpp">
+      <Filter>源文件\pagedesign</Filter>
+    </ClCompile>
+    <ClCompile Include="pagedesign\bates_preview.cpp">
+      <Filter>源文件\pagedesign</Filter>
+    </ClCompile>
+    <ClCompile Include="sign\sign_place_draw.cpp">
+      <Filter>源文件\sign</Filter>
+    </ClCompile>
+    <ClCompile Include="sign\sign_place_img.cpp">
+      <Filter>源文件\sign</Filter>
+    </ClCompile>
+    <ClCompile Include="sign\sign_place_input.cpp">
+      <Filter>源文件\sign</Filter>
+    </ClCompile>
+    <ClCompile Include="sign\sign_place_dlg.cpp">
+      <Filter>源文件\sign</Filter>
+    </ClCompile>
+    <ClCompile Include="sign\sign_place_tool.cpp">
+      <Filter>源文件\sign</Filter>
+    </ClCompile>
+    <ClCompile Include="sign_digital\sign_crypto.cpp">
+      <Filter>源文件\sign</Filter>
+    </ClCompile>
+    <ClCompile Include="sign_digital\sign_dialogs.cpp">
+      <Filter>源文件\sign</Filter>
+    </ClCompile>
+    <ClCompile Include="sign_digital\sign_panel.cpp">
+      <Filter>源文件\sign</Filter>
+    </ClCompile>
+    <ClCompile Include="sign_digital\sign_view.cpp">
+      <Filter>源文件\sign</Filter>
+    </ClCompile>
+    <ClCompile Include="sign_digital\sign_menu.cpp">
+      <Filter>源文件\sign</Filter>
+    </ClCompile>
+    <ClCompile Include="sign_digital\sign_tool.cpp">
+      <Filter>源文件\sign</Filter>
+    </ClCompile>
+    <ClCompile Include="sign_digital\sign_annot_handler.cpp">
+      <Filter>源文件\sign</Filter>
+    </ClCompile>
+    <ClCompile Include="sign_digital\sign_icons.cpp">
+      <Filter>源文件\sign</Filter>
+    </ClCompile>
+    <ClCompile Include="sign\module_sign.cpp">
+      <Filter>源文件\sign</Filter>
+    </ClCompile>
+    <ClCompile Include="BlankPageSettingDlg.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="WXLogingDlg.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Updater\AmdEdt_Updater.cpp">
+      <Filter>源文件\updater</Filter>
+    </ClCompile>
+    <ClCompile Include="Updater\httpdownloader.cpp">
+      <Filter>源文件\updater</Filter>
+    </ClCompile>
+    <ClCompile Include="floatwnd\SelTextPane.cpp">
+      <Filter>源文件\floatwnd</Filter>
+    </ClCompile>
+    <ClCompile Include="floatwnd\TranslatePane.cpp">
+      <Filter>源文件\floatwnd</Filter>
+    </ClCompile>
+    <ClCompile Include="TransPromptDlg.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="annots\handler_link.cpp">
+      <Filter>源文件\annots</Filter>
+    </ClCompile>
+    <ClCompile Include="annots\tool_link.cpp">
+      <Filter>源文件\annots</Filter>
+    </ClCompile>
+    <ClCompile Include="annots\dlg_linksetting.cpp">
+      <Filter>源文件\annots</Filter>
+    </ClCompile>
+    <ClCompile Include="annots\dlg_trust.cpp">
+      <Filter>源文件\annots</Filter>
+    </ClCompile>
+    <ClCompile Include="toolpane\floattoolbar.cpp">
+      <Filter>源文件\maintool</Filter>
+    </ClCompile>
+    <ClCompile Include="navviews\layerview.cpp">
+      <Filter>源文件\navviews</Filter>
+    </ClCompile>
+    <ClCompile Include="toolpane\filelistBtn.cpp">
+      <Filter>源文件\maintool</Filter>
+    </ClCompile>
+    <ClCompile Include="toolpane\filelistWnd.cpp">
+      <Filter>源文件\maintool</Filter>
+    </ClCompile>
+    <ClCompile Include="RenameDlg.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="FileMgr\FileDateMgr.cpp">
+      <Filter>源文件\FileMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="home\CloudFileWnd.cpp">
+      <Filter>源文件\home</Filter>
+    </ClCompile>
+    <ClCompile Include="home\FileMgrWnd.cpp">
+      <Filter>源文件\home</Filter>
+    </ClCompile>
+    <ClCompile Include="home\StarFileWnd.cpp">
+      <Filter>源文件\home</Filter>
+    </ClCompile>
+    <ClCompile Include="VeriyCodeDlg.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="NewClassicDlg.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="floatwnd\annot_panes.cpp">
+      <Filter>源文件\floatwnd</Filter>
+    </ClCompile>
+    <ClCompile Include="floatwnd\floatpanebase.cpp">
+      <Filter>源文件\floatwnd</Filter>
+    </ClCompile>
+    <ClCompile Include="floatwnd\SignPane.cpp">
+      <Filter>源文件\floatwnd</Filter>
+    </ClCompile>
+    <ClCompile Include="floatwnd\EditTextPane.cpp">
+      <Filter>源文件\floatwnd</Filter>
+    </ClCompile>
+    <ClCompile Include="floatwnd\EditImgPane.cpp">
+      <Filter>源文件\floatwnd</Filter>
+    </ClCompile>
+    <ClCompile Include="dlg_widgets.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="floatwnd\SecurityPane.cpp">
+      <Filter>源文件\floatwnd</Filter>
+    </ClCompile>
+    <ClCompile Include="MultipleDlg.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="navviews\attachmentview.cpp">
+      <Filter>源文件\navviews</Filter>
+    </ClCompile>
+    <ClCompile Include="navviews\searchview.cpp">
+      <Filter>源文件\navviews</Filter>
+    </ClCompile>
+    <ClCompile Include="Common\DateTime.cpp">
+      <Filter>源文件\Common</Filter>
+    </ClCompile>
+    <ClCompile Include="navviews\AddDescDlg.cpp">
+      <Filter>源文件\navviews</Filter>
+    </ClCompile>
+    <ClCompile Include="navviews\advschdlgs.cpp">
+      <Filter>源文件\navviews</Filter>
+    </ClCompile>
+    <ClCompile Include="dlgWelcome.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="home\dlgCloudFileChanged.cpp">
+      <Filter>源文件\home</Filter>
+    </ClCompile>
+    <ClCompile Include="home\CloudFileList.cpp">
+      <Filter>源文件\home</Filter>
+    </ClCompile>
+    <ClCompile Include="FindTextDlg.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Updater\dlgAlphaTestExpried.cpp">
+      <Filter>源文件\updater</Filter>
+    </ClCompile>
+    <ClCompile Include="dlg_crossreading.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="dlg_waitbuy.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="dlgs_prompt.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="dlg_pdfagent.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="agent\dlg_agent_plan.cpp">
+      <Filter>源文件\agent</Filter>
+    </ClCompile>
+    <ClCompile Include="agent\dlg_agent_rename.cpp">
+      <Filter>源文件\agent</Filter>
+    </ClCompile>
+    <ClCompile Include="agent\agent_doc_store.cpp">
+      <Filter>源文件\agent</Filter>
+    </ClCompile>
+    <ClCompile Include="agent\agent_doc_command.cpp">
+      <Filter>源文件\agent</Filter>
+    </ClCompile>
+    <ClCompile Include="agent\agent_ui.cpp">
+      <Filter>源文件\agent</Filter>
+    </ClCompile>
+    <ClCompile Include="agent\agent_theme.cpp">
+      <Filter>源文件\agent</Filter>
+    </ClCompile>
+    <ClCompile Include="agent\agent_export.cpp">
+      <Filter>源文件\agent</Filter>
+    </ClCompile>
+    <ClCompile Include="agent\agent_export_archive.cpp">
+      <Filter>源文件\agent</Filter>
+    </ClCompile>
+    <ClCompile Include="agent\agent_export_doc.cpp">
+      <Filter>源文件\agent</Filter>
+    </ClCompile>
+    <ClCompile Include="agent\agent_export_image.cpp">
+      <Filter>源文件\agent</Filter>
+    </ClCompile>
+    <ClCompile Include="agent\agent_export_pdf.cpp">
+      <Filter>源文件\agent</Filter>
+    </ClCompile>
+    <ClCompile Include="agent\agent_export_util.cpp">
+      <Filter>源文件\agent</Filter>
+    </ClCompile>
+    <ClCompile Include="agent\agent_image_util.cpp">
+      <Filter>源文件\agent</Filter>
+    </ClCompile>
+    <ClCompile Include="agent\agent_zip.cpp">
+      <Filter>源文件\agent</Filter>
+    </ClCompile>
+    <ClCompile Include="agent\agent_path.cpp">
+      <Filter>源文件\agent</Filter>
+    </ClCompile>
+    <ClCompile Include="agent\agent_pdf_util.cpp">
+      <Filter>源文件\agent</Filter>
+    </ClCompile>
+    <ClCompile Include="agent\agent_plan.cpp">
+      <Filter>源文件\agent</Filter>
+    </ClCompile>
+    <ClCompile Include="agent\agent_rename.cpp">
+      <Filter>源文件\agent</Filter>
+    </ClCompile>
+    <ClCompile Include="agent\agent_runner.cpp">
+      <Filter>源文件\agent</Filter>
+    </ClCompile>
+    <ClCompile Include="agent\agent_service.cpp">
+      <Filter>源文件\agent</Filter>
+    </ClCompile>
+    <ClCompile Include="agent\agent_tools.cpp">
+      <Filter>源文件\agent</Filter>
+    </ClCompile>
+    <ClCompile Include="agent_ai.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SkinMgr\SkinMgr.cpp">
+      <Filter>源文件\SkinMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="widgets\scrollbar.cpp">
+      <Filter>源文件\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="toolpane\maintoolbar.cpp">
+      <Filter>源文件\maintool</Filter>
+    </ClCompile>
+    <ClCompile Include="widgets\menu.cpp">
+      <Filter>源文件\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="pdfview_oncmd.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="widgets\editctrl.cpp">
+      <Filter>源文件\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="MultipleDlgList.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="widgets\treectrl.cpp">
+      <Filter>源文件\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="rightpanel\colorpanel.cpp">
+      <Filter>源文件\rightpanel</Filter>
+    </ClCompile>
+    <ClCompile Include="rightpanel\AmdEdt_FindResultView.cpp">
+      <Filter>源文件\rightpanel</Filter>
+    </ClCompile>
+    <ClCompile Include="rightpanel\AmdEdt_TranslateView.cpp">
+      <Filter>源文件\rightpanel</Filter>
+    </ClCompile>
+    <ClCompile Include="rightpanel\rightpanelbtns.cpp">
+      <Filter>源文件\rightpanel</Filter>
+    </ClCompile>
+    <ClCompile Include="dlg_transmode.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="PhotoBookView.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="widgets\roundtipwnd.cpp">
+      <Filter>源文件\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="AuthCpp\CUiConfigCache.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="AuthCpp\CUiConfigState.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="homepage_layout.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="homepage_item.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="MarkdownWnd\ImageCache.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="MarkdownWnd\MarkdownParser.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="MarkdownWnd\MarkdownWnd.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="rightpanel\AiMindMapCanvas.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="rightpanel\AmdEdt_AiChatView.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Printer\batchprint.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Plugin\plugin_loader.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Plugin\plugin_registry.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Plugin\plugin_widgets.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Plugin\plugin_draw.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Plugin\plugin_ui.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="AmindPDF.reg" />
+    <None Include="res\AmindPDF.rc2">
+      <Filter>资源文件</Filter>
+    </None>
+    <None Include="res\hand.cur">
+      <Filter>资源文件</Filter>
+    </None>
+    <None Include="res\catch.cur">
+      <Filter>资源文件</Filter>
+    </None>
+    <None Include="res\cursor1.cur">
+      <Filter>资源文件</Filter>
+    </None>
+    <None Include="res\cursor\Cross.cur">
+      <Filter>资源文件</Filter>
+    </None>
+    <None Include="res\cursor\HBeam.cur">
+      <Filter>资源文件</Filter>
+    </None>
+    <None Include="res\cursor\Pointer.cur">
+      <Filter>资源文件</Filter>
+    </None>
+    <None Include="res\cursor\Select.cur">
+      <Filter>资源文件</Filter>
+    </None>
+    <None Include="res\cursor\selectcopy.cur">
+      <Filter>资源文件</Filter>
+    </None>
+    <None Include="res\cursor\selectdrag.cur">
+      <Filter>资源文件</Filter>
+    </None>
+    <None Include="res\cursor\selectnodrag.cur">
+      <Filter>资源文件</Filter>
+    </None>
+    <None Include="res\cursor\sizeall.cur">
+      <Filter>资源文件</Filter>
+    </None>
+    <None Include="res\cursor\sizenesw.cur">
+      <Filter>资源文件</Filter>
+    </None>
+    <None Include="res\cursor\sizens.cur">
+      <Filter>资源文件</Filter>
+    </None>
+    <None Include="res\cursor\sizenwse.cur">
+      <Filter>资源文件</Filter>
+    </None>
+    <None Include="res\cursor\sizewe.cur">
+      <Filter>资源文件</Filter>
+    </None>
+    <None Include="res\cursor\eraser.cur">
+      <Filter>资源文件</Filter>
+    </None>
+    <None Include="res\cursor\highlight.cur">
+      <Filter>资源文件</Filter>
+    </None>
+    <None Include="res\addtext.cur">
+      <Filter>资源文件</Filter>
+    </None>
+    <None Include="res\cursor\cursor4.cur">
+      <Filter>资源文件</Filter>
+    </None>
+    <None Include="res\point_link.cur">
+      <Filter>资源文件</Filter>
+    </None>
+    <None Include="res\Cross.cur">
+      <Filter>资源文件</Filter>
+    </None>
+    <None Include="res\cursor\pencil.cur">
+      <Filter>资源文件</Filter>
+    </None>
+    <None Include="res\home_icons.pdf" />
+    <None Include="res\Titlebar_icons.pdf" />
+    <None Include="res\OpenPDFImage.pdf" />
+    <None Include="res\filebar.pdf" />
+    <None Include="res\dropdown_arrow.pdf" />
+    <None Include="res\sep.pdf" />
+    <None Include="res\NavBar.pdf" />
+    <None Include="res\Nav_thumb_toolbar.pdf" />
+    <None Include="res\Nav_outline_toolbar.pdf" />
+    <None Include="res\Nav_annots_toolbar.pdf" />
+    <None Include="res\Nav_attachement_toolbar.pdf" />
+    <None Include="res\Nav_search_toolbar.pdf" />
+    <None Include="res\fileicon.pdf" />
+    <None Include="res\TreeDropIcon.pdf" />
+    <None Include="res\ReadBar_Bottom.pdf" />
+    <None Include="res\MainTool_ReadBar.pdf" />
+    <None Include="res\MainTool_Common.pdf" />
+    <None Include="res\MainTool_EditBar.pdf" />
+    <None Include="res\MainTool_Annots.pdf" />
+    <None Include="res\MainTool_Convert.pdf" />
+    <None Include="res\MainTool_Pages.pdf" />
+    <None Include="res\MainTool_Protect.pdf" />
+    <None Include="res\MainTool_Tools.pdf" />
+    <None Include="res\MainTool_ReadBar_Sel.pdf" />
+    <None Include="res\MainTool_EditBar_Sel.pdf" />
+    <None Include="res\MainTool_AnnotBar_Sel.pdf" />
+    <None Include="res\AnnotColorPane_CheckIcon.pdf" />
+    <None Include="res\AnnotContextPane.pdf" />
+    <None Include="res\ProtectionPane.pdf" />
+    <None Include="res\ProtectionOption.pdf" />
+    <None Include="res\NoSignIcon.pdf" />
+    <None Include="res\WatermarkMenu.pdf" />
+    <None Include="res\BackgroundMenu.pdf" />
+    <None Include="res\HFMenu.pdf" />
+    <None Include="res\BatesNMenu.pdf" />
+    <None Include="res\NavPane_NoComments.pdf" />
+    <None Include="res\NavPane_NoBookmark.pdf" />
+    <None Include="res\NavPane_NoAttachment.pdf" />
+    <None Include="res\NavPane_NoLayer.pdf" />
+    <None Include="res\NavPane_AnnotItemIcons.pdf" />
+    <None Include="res\SelTextPane.pdf" />
+    <None Include="res\EditTextPane.pdf" />
+    <None Include="res\EditImgPane.pdf" />
+    <None Include="res\Edit_UpDownArrow.pdf" />
+    <None Include="res\dlgprinter_icons.pdf" />
+    <None Include="res\dlg_selpagebar_icons.pdf" />
+    <None Include="res\dlg_wm_icons.pdf" />
+    <None Include="res\dlg_pd_templ.pdf" />
+    <None Include="res\dlg_hf_layout.pdf" />
+    <None Include="res\dlg_hf_date_pagenumber.pdf" />
+    <None Include="res\dlg_hf_margints.pdf" />
+    <None Include="res\dlg_crop_reset.pdf" />
+    <None Include="res\dlg_multi_icons.pdf" />
+    <None Include="res\dlg_multi_item_icons.pdf" />
+    <None Include="res\NoRecentFiles.pdf" />
+    <None Include="res\Tab_Close.pdf" />
+    <None Include="res\SavePromptIcon.pdf" />
+    <None Include="res\SecurityPromptIcon.pdf" />
+    <None Include="res\PromptIcon.pdf" />
+    <None Include="res\UpdateDlgIcons.pdf" />
+    <None Include="res\BookmarkIcons.pdf" />
+    <None Include="res\Loading_Mini.pdf" />
+    <None Include="res\LoginIcons.pdf" />
+    <None Include="res\AccountPaneIcons.pdf" />
+    <None Include="res\AboutBoxIcons.pdf" />
+    <None Include="res\CrossReadingDlgIcons.pdf" />
+    <None Include="res\TransDoc_AiIcon.pdf" />
+    <None Include="res\AI_MenuIcons.pdf" />
+    <None Include="res\AI_AgnetIcons.pdf" />
+    <None Include="res\RestartDlgIcon.pdf" />
+    <None Include="res\PromptDlgIcons.pdf" />
+    <None Include="res\upgrade_dlg_bg.pdf" />
+    <None Include="res\TransPane_Icons.pdf" />
+    <None Include="res\TransDocDlg_Icons.pdf" />
+    <None Include="res\PhotoBook_empty.pdf" />
+    <None Include="res\PhotoBook_Plus.pdf" />
+    <None Include="res\Check_LayoutMode.pdf" />
+    <None Include="res\PhotoBookPreview_DelBtn.pdf" />
+    <None Include="res\AnnotPopupIcons.pdf" />
+    <None Include="res\SingContextPane.pdf" />
+    <None Include="res\HomePageItemMenuIcons.pdf" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="AmindPDF.rc">
+      <Filter>资源文件</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="res\userimages.bmp">
+      <Filter>资源文件</Filter>
+    </Image>
+    <Image Include="res\AmindPDFDoc.ico">
+      <Filter>资源文件</Filter>
+    </Image>
+    <Image Include="res\AmindPDF.ico">
+      <Filter>资源文件</Filter>
+    </Image>
+    <Image Include="res\Toolbar.bmp">
+      <Filter>资源文件</Filter>
+    </Image>
+    <Image Include="res\Toolbar256.bmp">
+      <Filter>资源文件</Filter>
+    </Image>
+    <Image Include="res\icon1.ico">
+      <Filter>资源文件</Filter>
+    </Image>
+    <Image Include="res\prompt.ico">
+      <Filter>资源文件</Filter>
+    </Image>
+    <Image Include="res\PDFacademy_amd.ico">
+      <Filter>资源文件</Filter>
+    </Image>
+    <Image Include="res\PDFacademy_file.ico">
+      <Filter>资源文件</Filter>
+    </Image>
+  </ItemGroup>
+</Project>

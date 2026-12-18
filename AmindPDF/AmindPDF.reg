@@ -1,0 +1,9 @@
+﻿REGEDIT
+
+HKEY_CLASSES_ROOT\.pdf = AmindPDF.Document
+HKEY_CLASSES_ROOT\AmindPDF.Document\shell\open\command = AmindPDF.EXE %1
+HKEY_CLASSES_ROOT\AmindPDF.Document\shell\open\ddeexec = [open("%1")]
+HKEY_CLASSES_ROOT\AmindPDF.Document\shell\open\ddeexec\application = AmindPDF
+
+HKEY_CLASSES_ROOT\AmindPDF.Document = AmindPDF.Document
+
